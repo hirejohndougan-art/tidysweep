@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitor zagrożeń",
+  "loading": "Ładowanie...",
+  "statusBar": {
+    "blacklistVersion": "Czarna lista",
+    "connectionsScanned": "Połączenia przeskanowano {{time}}",
+    "dnsScanned": "DNS przeskanowano {{time}}",
+    "threatsDetected": "Wykryto {{count}} zagrożenie",
+    "threatsDetectedPlural": "Wykryto {{count}} zagrożenia",
+    "noThreatsDetected": "Nie wykryto zagrożeń"
+  },
+  "allClear": {
+    "title": "Brak zagrożeń",
+    "description": "Nie wykryto podejrzanych połączeń ani wpisów DNS. Monitor nadal skanuje w tle."
+  },
+  "flaggedConnections": "Oznaczone połączenia",
+  "flaggedDnsEntries": "Oznaczone wpisy DNS",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Uhkamonitori",
+  "loading": "Ladataan...",
+  "statusBar": {
+    "blacklistVersion": "Estolista",
+    "connectionsScanned": "Yhteydet tarkistettu {{time}}",
+    "dnsScanned": "DNS tarkistettu {{time}}",
+    "threatsDetected": "{{count}} uhka havaittu",
+    "threatsDetectedPlural": "{{count}} uhkaa havaittu",
+    "noThreatsDetected": "Uhkiä ei havaittu"
+  },
+  "allClear": {
+    "title": "Kaikki kunnossa",
+    "description": "Epäilyttäviä yhteyksiä tai DNS-merkintöjä ei havaittu. Monitori jatkaa tarkistusta taustalla."
+  },
+  "flaggedConnections": "Merkityt yhteydet",
+  "flaggedDnsEntries": "Merkityt DNS-merkinnät",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Güvenlik Açıkları",
+  "refetchButton": "Yenile",
+  "emptyState": {
+    "title": "Güvenlik Açığı Algılanmadı"
+  },
+  "severity": {
+    "critical": "Kritik",
+    "high": "Yüksek",
+    "medium": "Orta",
+    "low": "Düşük",
+    "none": "Yok"
+  },
+  "summary": {
+    "total": "Toplam",
+    "critical": "Kritik",
+    "high": "Yüksek",
+    "medium": "Orta",
+    "low": "Düşük"
+  },
+  "filter": {
+    "all": "Tümü",
+    "searchPlaceholder": "Uygulama adına veya CVE kimliğine göre ara...",
+    "noResults": "Geçerli filtrelerinizle eşleşen güvenlik açığı yok"
+  },
+  "error": {
+    "title": "Güvenlik Açıkları Yüklenemedi"
+  },
+  "card": {
+    "installed": "Yüklü: {{version}}",
+    "fixAvailable": "Düzeltme: {{version}}",
+    "noFix": "Düzeltme yok",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "İlk algılanma: {{date}}",
+    "lastScanned": "Son tarama: {{date}}",
+    "viewDetails": "CVE Ayrıntılarını Görüntüle",
+    "checkForUpdates": "Güncellemeleri Denetle"
+  },
+  "pagination": {
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "page": "Sayfa {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Güvenlik açığı verileri yüklenemedi"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Breach Monitor",
+  "pageDescription": "Kontrollér, om dine e-mailadresser er blevet eksponeret i kendte databrud",
+  "loading": "Indlæser data om databrud...",
+  "summary": {
+    "totalBreaches": "Samlet antal databrud",
+    "unacknowledged": "Nye",
+    "emailsMonitored": "Overvågede e-mails"
+  },
+  "addEmail": {
+    "placeholder": "Indtast en e-mailadresse",
+    "button": "Tilføj e-mail",
+    "adding": "Tilføjer..."
+  },
+  "toast": {
+    "fetchFailed": "Kunne ikke indlæse data om databrud",
+    "addFailed": "Kunne ikke tilføje e-mail",
+    "removeFailed": "Kunne ikke fjerne e-mail",
+    "invalidEmail": "Indtast en gyldig e-mailadresse",
+    "limitReached": "Grænsen for e-mails er nået for dit abonnement",
+    "acknowledged": "Databrud markeret som gennemgået",
+    "acknowledgeFailed": "Kunne ikke markere databrud som gennemgået"
+  },
+  "emptyState": {
+    "noEmails": "Ingen overvågede e-mails",
+    "noEmailsDesc": "Tilføj en e-mailadresse for at kontrollere tidligere databrud og overvåge løbende for nye lækager.",
+    "allClear": "Ingen problemer fundet",
+    "allClearDesc": "Ingen af dine overvågede e-mails er fundet i nogen kendte databrud.",
+    "noBreachesForEmail": "Ingen databrud fundet for denne e-mail",
+    "selectEmail": "Vælg en e-mail på listen for at se detaljer om databrud"
+  },
+  "error": {
+    "title": "Kunne ikke indlæse data om databrud"
+  },
+  "emailList": {
+    "breaches": "{{count}} databrud",
+    "breaches_other": "{{count}} databrud",
+    "newBreaches": "{{count}} nye",
+    "noBreaches": "Ingen databrud",
+    "checking": "Kontrollerer...",
+    "paused": "Sat på pause",
+    "remove": "Fjern e-mail",
+    "lastChecked": "Kontrolleret {{date}}"
+  },
+  "table": {
+    "email": "E-mail",
+    "breach": "Databrud",
+    "date": "Dato",
+    "accounts": "Konti",
+    "data": "Kompromitterede data",
+    "status": "Status",
+    "actions": "",
+    "new": "Ny",
+    "reviewed": "Gennemgået",
+    "sensitive": "Følsomt databrud",
+    "verified": "Bekræftet",
+    "unverified": "Ikke bekræftet"
+  },
+  "filter": {
+    "allEmails": "Alle e-mails"
+  },
+  "actions": {
+    "acknowledge": "Markér som gennemgået",
+    "acknowledgeTooltip": "Markér dette databrud som set, så det ikke længere vises som nyt eller udløser meddelelser",
+    "acknowledgeAll": "Markér alle som gennemgået",
+    "acknowledgeAllTooltip": "Markér alle ikke-gennemgåede databrud som set"
+  },
+  "refetchButton": "Opdater"
+}

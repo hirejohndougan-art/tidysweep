@@ -1,0 +1,47 @@
+{
+  "pageTitle": "الثغرات الأمنية",
+  "refetchButton": "تحديث",
+  "emptyState": {
+    "title": "لم يتم اكتشاف أي ثغرات أمنية"
+  },
+  "severity": {
+    "critical": "حرجة",
+    "high": "مرتفعة",
+    "medium": "متوسطة",
+    "low": "منخفضة",
+    "none": "لا يوجد"
+  },
+  "summary": {
+    "total": "الإجمالي",
+    "critical": "حرجة",
+    "high": "مرتفعة",
+    "medium": "متوسطة",
+    "low": "منخفضة"
+  },
+  "filter": {
+    "all": "الكل",
+    "searchPlaceholder": "ابحث باسم التطبيق أو معرّف CVE...",
+    "noResults": "لا توجد ثغرات أمنية تطابق عوامل التصفية الحالية"
+  },
+  "error": {
+    "title": "فشل تحميل الثغرات الأمنية"
+  },
+  "card": {
+    "installed": "المثبت: {{version}}",
+    "fixAvailable": "الإصلاح: {{version}}",
+    "noFix": "لا يتوفر إصلاح",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "تم الاكتشاف لأول مرة: {{date}}",
+    "lastScanned": "آخر فحص: {{date}}",
+    "viewDetails": "عرض تفاصيل CVE",
+    "checkForUpdates": "التحقق من وجود تحديثات"
+  },
+  "pagination": {
+    "previous": "السابق",
+    "next": "التالي",
+    "page": "الصفحة {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "فشل تحميل بيانات الثغرات الأمنية"
+  }
+}

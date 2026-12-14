@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Trusselsmonitor",
+  "loading": "Indlæser...",
+  "statusBar": {
+    "blacklistVersion": "Sortliste",
+    "connectionsScanned": "Forbindelser scannet {{time}}",
+    "dnsScanned": "DNS scannet {{time}}",
+    "threatsDetected": "{{count}} trussel registreret",
+    "threatsDetectedPlural": "{{count}} trusler registreret",
+    "noThreatsDetected": "Ingen trusler registreret"
+  },
+  "allClear": {
+    "title": "Alt er i orden",
+    "description": "Der er ikke registreret mistænkelige forbindelser eller DNS-poster. Monitoren fortsætter scanningen i baggrunden."
+  },
+  "flaggedConnections": "Markerede forbindelser",
+  "flaggedDnsEntries": "Markerede DNS-poster",
+  "connectionPid": "PID {{pid}}"
+}

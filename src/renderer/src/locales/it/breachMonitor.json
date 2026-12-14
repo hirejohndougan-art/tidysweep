@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Monitoraggio violazioni",
+  "pageDescription": "Verifica se i tuoi indirizzi email sono stati esposti in violazioni dei dati note",
+  "loading": "Caricamento dei dati sulle violazioni...",
+  "summary": {
+    "totalBreaches": "Violazioni totali",
+    "unacknowledged": "Nuove",
+    "emailsMonitored": "Email monitorate"
+  },
+  "addEmail": {
+    "placeholder": "Inserisci un indirizzo email",
+    "button": "Aggiungi email",
+    "adding": "Aggiunta in corso..."
+  },
+  "toast": {
+    "fetchFailed": "Impossibile caricare i dati sulle violazioni",
+    "addFailed": "Impossibile aggiungere l'email",
+    "removeFailed": "Impossibile rimuovere l'email",
+    "invalidEmail": "Inserisci un indirizzo email valido",
+    "limitReached": "Limite di email raggiunto per il tuo piano",
+    "acknowledged": "Violazioni contrassegnate come esaminate",
+    "acknowledgeFailed": "Impossibile confermare le violazioni"
+  },
+  "emptyState": {
+    "noEmails": "Nessuna email monitorata",
+    "noEmailsDesc": "Aggiungi un indirizzo email per verificare eventuali violazioni dei dati passate e monitorare continuamente nuove fughe di dati.",
+    "allClear": "Nessun problema rilevato",
+    "allClearDesc": "Nessuna delle tue email monitorate è stata trovata in violazioni dei dati note.",
+    "noBreachesForEmail": "Nessuna violazione trovata per questa email",
+    "selectEmail": "Seleziona un'email dall'elenco per visualizzare i dettagli della violazione"
+  },
+  "error": {
+    "title": "Impossibile caricare i dati sulle violazioni"
+  },
+  "emailList": {
+    "breaches": "{{count}} violazione",
+    "breaches_other": "{{count}} violazioni",
+    "newBreaches": "{{count}} nuove",
+    "noBreaches": "Nessuna violazione",
+    "checking": "Verifica in corso...",
+    "paused": "In pausa",
+    "remove": "Rimuovi email",
+    "lastChecked": "Verificata {{date}}"
+  },
+  "table": {
+    "email": "Email",
+    "breach": "Violazione",
+    "date": "Data",
+    "accounts": "Account",
+    "data": "Dati compromessi",
+    "status": "Stato",
+    "actions": "",
+    "new": "Nuova",
+    "reviewed": "Esaminata",
+    "sensitive": "Violazione sensibile",
+    "verified": "Verificata",
+    "unverified": "Non verificata"
+  },
+  "filter": {
+    "allEmails": "Tutte le email"
+  },
+  "actions": {
+    "acknowledge": "Contrassegna come esaminata",
+    "acknowledgeTooltip": "Contrassegna questa violazione come già vista in modo che non venga più mostrata come nuova né generi notifiche",
+    "acknowledgeAll": "Contrassegna tutte come esaminate",
+    "acknowledgeAllTooltip": "Contrassegna tutte le violazioni non esaminate come già viste"
+  },
+  "refetchButton": "Aggiorna"
+}

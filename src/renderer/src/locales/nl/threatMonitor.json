@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Bedreigingsmonitor",
+  "loading": "Laden...",
+  "statusBar": {
+    "blacklistVersion": "Zwarte lijst",
+    "connectionsScanned": "Verbindingen gescand {{time}}",
+    "dnsScanned": "DNS gescand {{time}}",
+    "threatsDetected": "{{count}} bedreiging gedetecteerd",
+    "threatsDetectedPlural": "{{count}} bedreigingen gedetecteerd",
+    "noThreatsDetected": "Geen bedreigingen gedetecteerd"
+  },
+  "allClear": {
+    "title": "Alles in orde",
+    "description": "Er zijn geen verdachte verbindingen of DNS-vermeldingen gedetecteerd. De monitor blijft op de achtergrond scannen."
+  },
+  "flaggedConnections": "Gemarkeerde verbindingen",
+  "flaggedDnsEntries": "Gemarkeerde DNS-vermeldingen",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "कमज़ोरियाँ",
+  "refetchButton": "रीफ़्रेश करें",
+  "emptyState": {
+    "title": "कोई कमज़ोरी नहीं मिली"
+  },
+  "severity": {
+    "critical": "गंभीर",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "निम्न",
+    "none": "कोई नहीं"
+  },
+  "summary": {
+    "total": "कुल",
+    "critical": "गंभीर",
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "निम्न"
+  },
+  "filter": {
+    "all": "सभी",
+    "searchPlaceholder": "ऐप नाम या CVE ID से खोजें...",
+    "noResults": "आपके वर्तमान फ़िल्टर से मेल खाने वाली कोई कमज़ोरी नहीं है"
+  },
+  "error": {
+    "title": "कमज़ोरियाँ लोड नहीं हो सकीं"
+  },
+  "card": {
+    "installed": "इंस्टॉल किया गया: {{version}}",
+    "fixAvailable": "समाधान: {{version}}",
+    "noFix": "कोई समाधान उपलब्ध नहीं है",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "पहली बार पता चला: {{date}}",
+    "lastScanned": "अंतिम स्कैन: {{date}}",
+    "viewDetails": "CVE विवरण देखें",
+    "checkForUpdates": "अपडेट के लिए जाँचें"
+  },
+  "pagination": {
+    "previous": "पिछला",
+    "next": "अगला",
+    "page": "पृष्ठ {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "कमज़ोरी डेटा लोड नहीं किया जा सका"
+  }
+}

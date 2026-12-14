@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Уязвимости",
+  "refetchButton": "Обновить",
+  "emptyState": {
+    "title": "Уязвимости не обнаружены"
+  },
+  "severity": {
+    "critical": "Критический",
+    "high": "Высокий",
+    "medium": "Средний",
+    "low": "Низкий",
+    "none": "Нет"
+  },
+  "summary": {
+    "total": "Всего",
+    "critical": "Критический",
+    "high": "Высокий",
+    "medium": "Средний",
+    "low": "Низкий"
+  },
+  "filter": {
+    "all": "Все",
+    "searchPlaceholder": "Поиск по названию приложения или ID CVE...",
+    "noResults": "Нет уязвимостей, соответствующих текущим фильтрам"
+  },
+  "error": {
+    "title": "Не удалось загрузить уязвимости"
+  },
+  "card": {
+    "installed": "Установлено: {{version}}",
+    "fixAvailable": "Исправление: {{version}}",
+    "noFix": "Исправление недоступно",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Впервые обнаружено: {{date}}",
+    "lastScanned": "Последнее сканирование: {{date}}",
+    "viewDetails": "Просмотреть сведения о CVE",
+    "checkForUpdates": "Проверить наличие обновлений"
+  },
+  "pagination": {
+    "previous": "Назад",
+    "next": "Далее",
+    "page": "Страница {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Не удалось загрузить данные об уязвимостях"
+  }
+}

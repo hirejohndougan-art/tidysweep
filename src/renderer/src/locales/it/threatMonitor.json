@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitor minacce",
+  "loading": "Caricamento...",
+  "statusBar": {
+    "blacklistVersion": "Blacklist",
+    "connectionsScanned": "Connessioni analizzate {{time}}",
+    "dnsScanned": "DNS analizzati {{time}}",
+    "threatsDetected": "{{count}} minaccia rilevata",
+    "threatsDetectedPlural": "{{count}} minacce rilevate",
+    "noThreatsDetected": "Nessuna minaccia rilevata"
+  },
+  "allClear": {
+    "title": "Nessun problema rilevato",
+    "description": "Non sono state rilevate connessioni sospette o voci DNS sospette. Il monitor continua l'analisi in background."
+  },
+  "flaggedConnections": "Connessioni segnalate",
+  "flaggedDnsEntries": "Voci DNS segnalate",
+  "connectionPid": "PID {{pid}}"
+}

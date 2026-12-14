@@ -1,0 +1,19 @@
+{
+  "pageTitle": "پایش تهدیدها",
+  "loading": "در حال بارگذاری...",
+  "statusBar": {
+    "blacklistVersion": "فهرست مسدودسازی",
+    "connectionsScanned": "اتصالات بررسی‌شده: {{time}}",
+    "dnsScanned": "موارد DNS بررسی‌شده: {{time}}",
+    "threatsDetected": "{{count}} تهدید شناسایی شد",
+    "threatsDetectedPlural": "{{count}} تهدید شناسایی شد",
+    "noThreatsDetected": "هیچ تهدیدی شناسایی نشد"
+  },
+  "allClear": {
+    "title": "همه‌چیز امن است",
+    "description": "هیچ اتصال مشکوک یا مورد مشکوکی در ورودی‌های DNS شناسایی نشده است. پایش در پس‌زمینه ادامه دارد."
+  },
+  "flaggedConnections": "اتصالات مشکوک شناسایی‌شده",
+  "flaggedDnsEntries": "ورودی‌های DNS مشکوک شناسایی‌شده",
+  "connectionPid": "شناسه فرایند (PID): {{pid}}"
+}

@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "باز کردن Tidy & Sweep",
+  "quit": "خروج",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - وظیفه زمان‌بندی‌شده",
+  "scheduledTaskNotificationBody": "در حال اجرای «{{name}}»...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - اسکن کامل شد",
+  "scanCompleteNotificationBody": "{{itemCount}} مورد ({{sizeMB}} مگابایت) برای پاک‌سازی پیدا شد.",
+  "scheduledScanName": "اسکن زمان‌بندی‌شده",
+  "rendererStartupFailureTitle": "Tidy & Sweep راه‌اندازی نشد",
+  "rendererStartupFailureMessage": "Tidy & Sweep نتوانست رابط خود را راه‌اندازی کند و باید بسته شود. هنگام گزارش این مشکل، لطفاً فایل گزارش نشان‌داده‌شده در زیر را پیوست کنید."
+}

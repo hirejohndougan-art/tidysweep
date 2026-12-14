@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Sårbarheter",
+  "refetchButton": "Uppdatera",
+  "emptyState": {
+    "title": "Inga sårbarheter upptäcktes"
+  },
+  "severity": {
+    "critical": "Kritisk",
+    "high": "Hög",
+    "medium": "Medel",
+    "low": "Låg",
+    "none": "Ingen"
+  },
+  "summary": {
+    "total": "Totalt",
+    "critical": "Kritisk",
+    "high": "Hög",
+    "medium": "Medel",
+    "low": "Låg"
+  },
+  "filter": {
+    "all": "Alla",
+    "searchPlaceholder": "Sök efter appnamn eller CVE-ID...",
+    "noResults": "Inga sårbarheter matchar dina aktuella filter"
+  },
+  "error": {
+    "title": "Det gick inte att läsa in sårbarheter"
+  },
+  "card": {
+    "installed": "Installerad: {{version}}",
+    "fixAvailable": "Åtgärd: {{version}}",
+    "noFix": "Ingen åtgärd tillgänglig",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Upptäcktes först: {{date}}",
+    "lastScanned": "Senast skannad: {{date}}",
+    "viewDetails": "Visa CVE-detaljer",
+    "checkForUpdates": "Sök efter uppdateringar"
+  },
+  "pagination": {
+    "previous": "Föregående",
+    "next": "Nästa",
+    "page": "Sida {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Det gick inte att läsa in sårbarhetsdata"
+  }
+}

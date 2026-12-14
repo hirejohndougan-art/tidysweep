@@ -1,0 +1,47 @@
+{
+  "pageTitle": "פגיעויות",
+  "refetchButton": "רענן",
+  "emptyState": {
+    "title": "לא זוהו פגיעויות"
+  },
+  "severity": {
+    "critical": "קריטית",
+    "high": "גבוהה",
+    "medium": "בינונית",
+    "low": "נמוכה",
+    "none": "ללא"
+  },
+  "summary": {
+    "total": "סה״כ",
+    "critical": "קריטית",
+    "high": "גבוהה",
+    "medium": "בינונית",
+    "low": "נמוכה"
+  },
+  "filter": {
+    "all": "הכול",
+    "searchPlaceholder": "חפש לפי שם היישום או מזהה CVE...",
+    "noResults": "אין פגיעויות התואמות למסננים הנוכחיים שלך"
+  },
+  "error": {
+    "title": "טעינת הפגיעויות נכשלה"
+  },
+  "card": {
+    "installed": "מותקן: {{version}}",
+    "fixAvailable": "תיקון: {{version}}",
+    "noFix": "אין תיקון זמין",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "זוהה לראשונה: {{date}}",
+    "lastScanned": "נסרק לאחרונה: {{date}}",
+    "viewDetails": "הצג פרטי CVE",
+    "checkForUpdates": "בדוק אם קיימים עדכונים"
+  },
+  "pagination": {
+    "previous": "הקודם",
+    "next": "הבא",
+    "page": "עמוד {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "טעינת נתוני הפגיעויות נכשלה"
+  }
+}

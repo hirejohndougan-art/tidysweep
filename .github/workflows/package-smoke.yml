@@ -1,0 +1,83 @@
+name: CI - Package Smoke Tests
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'package.json'
+      - 'package-lock.json'
+      - '.nvmrc'
+      - 'electron-builder.yml'
+      - 'electron-builder.arm64.yml'
+      - 'electron.vite.config.ts'
+      - 'tsconfig*.json'
+      - 'src/**'
+      - 'rules/**'
+      - 'resources/**'
+      - 'patches/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+  schedule:
+    - cron: '30 5 * * 2'
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: Source ref to validate for release recovery
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: package-smoke-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  package:
+    name: Packaged App (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            # The smoke executable must start unattended without a UAC prompt.
+            # This override applies only to this unpublished test package.
+            args: --win --x64 -c.win.requestedExecutionLevel=asInvoker -c.nsis.runAfterFinish=false -c.nsis.createDesktopShortcut=false -c.nsis.createStartMenuShortcut=false -c.appId=com.tidyandsweep.package-smoke
+            executable: dist/win-unpacked/Tidy and Sweep.exe
+          - os: windows-11-arm
+            args: --win nsis portable --arm64 --config electron-builder.arm64.yml -c.win.requestedExecutionLevel=asInvoker -c.nsis.runAfterFinish=false -c.nsis.createDesktopShortcut=false -c.nsis.createStartMenuShortcut=false -c.appId=com.tidyandsweep.package-smoke
+            executable: dist/win-arm64-unpacked/Tidy and Sweep.exe
+          - os: ubuntu-24.04-arm
+            args: --dir --linux --arm64
+            executable: dist/linux-arm64-unpacked/tidy-and-sweep
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          ref: ${{ inputs.ref || github.sha }}
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build
+        run: npm run build
+      - name: Package without signing or publishing
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: npx electron-builder --publish never ${{ matrix.args }}
+      - name: Verify packaged resources, native modules, and CLI
+        run: node scripts/package-smoke-test.js "${{ matrix.executable }}"
+        timeout-minutes: 5
+      - name: Verify Windows installer, update channel, and portable ZIP
+        if: runner.os == 'Windows'
+        run: node scripts/windows-package-smoke-test.js
+        timeout-minutes: 5

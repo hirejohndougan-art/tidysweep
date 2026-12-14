@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Otevřít Tidy & Sweep",
+  "quit": "Ukončit",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep – Naplánovaná úloha",
+  "scheduledTaskNotificationBody": "Spouští se „{{name}}“…",
+  "scanCompleteNotificationTitle": "Tidy & Sweep – Kontrola dokončena",
+  "scanCompleteNotificationBody": "Bylo nalezeno {{itemCount}} položek ({{sizeMB}} MB), které lze vyčistit.",
+  "scheduledScanName": "Naplánovaná kontrola",
+  "rendererStartupFailureTitle": "Tidy & Sweep se nepodařilo spustit",
+  "rendererStartupFailureMessage": "Tidy & Sweep nemohl spustit své rozhraní a musí se zavřít. Při hlášení tohoto problému přiložte soubor protokolu uvedený níže."
+}

@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Surveillance des violations",
+  "pageDescription": "Vérifiez si vos adresses e-mail ont été exposées dans des violations de données connues",
+  "loading": "Chargement des données de violation...",
+  "summary": {
+    "totalBreaches": "Total des violations",
+    "unacknowledged": "Nouvelles",
+    "emailsMonitored": "Adresses e-mail surveillées"
+  },
+  "addEmail": {
+    "placeholder": "Saisissez une adresse e-mail",
+    "button": "Ajouter une adresse e-mail",
+    "adding": "Ajout..."
+  },
+  "toast": {
+    "fetchFailed": "Échec du chargement des données de violation",
+    "addFailed": "Échec de l’ajout de l’adresse e-mail",
+    "removeFailed": "Échec de la suppression de l’adresse e-mail",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide",
+    "limitReached": "Limite d’adresses e-mail atteinte pour votre forfait",
+    "acknowledged": "Violations marquées comme examinées",
+    "acknowledgeFailed": "Échec du marquage des violations"
+  },
+  "emptyState": {
+    "noEmails": "Aucune adresse e-mail surveillée",
+    "noEmailsDesc": "Ajoutez une adresse e-mail pour rechercher d’anciennes violations de données et surveiller en continu les nouvelles fuites.",
+    "allClear": "Aucun problème détecté",
+    "allClearDesc": "Aucune de vos adresses e-mail surveillées n’a été trouvée dans des violations de données connues.",
+    "noBreachesForEmail": "Aucune violation trouvée pour cette adresse e-mail",
+    "selectEmail": "Sélectionnez une adresse e-mail dans la liste pour afficher les détails de la violation"
+  },
+  "error": {
+    "title": "Échec du chargement des données de violation"
+  },
+  "emailList": {
+    "breaches": "{{count}} violation",
+    "breaches_other": "{{count}} violations",
+    "newBreaches": "{{count}} nouvelle",
+    "noBreaches": "Aucune violation",
+    "checking": "Vérification...",
+    "paused": "En pause",
+    "remove": "Supprimer l’adresse e-mail",
+    "lastChecked": "Vérifié le {{date}}"
+  },
+  "table": {
+    "email": "E-mail",
+    "breach": "Violation",
+    "date": "Date",
+    "accounts": "Comptes",
+    "data": "Données compromises",
+    "status": "État",
+    "actions": "",
+    "new": "Nouvelle",
+    "reviewed": "Examinée",
+    "sensitive": "Violation sensible",
+    "verified": "Vérifiée",
+    "unverified": "Non vérifiée"
+  },
+  "filter": {
+    "allEmails": "Toutes les adresses e-mail"
+  },
+  "actions": {
+    "acknowledge": "Marquer comme examinée",
+    "acknowledgeTooltip": "Marquez cette violation comme vue afin qu’elle n’apparaisse plus comme nouvelle et ne déclenche plus de notifications",
+    "acknowledgeAll": "Tout marquer comme examiné",
+    "acknowledgeAllTooltip": "Marquer toutes les violations non examinées comme vues"
+  },
+  "refetchButton": "Actualiser"
+}

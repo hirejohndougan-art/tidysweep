@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Vulnerabilități",
+  "refetchButton": "Reîmprospătare",
+  "emptyState": {
+    "title": "Nu au fost detectate vulnerabilități"
+  },
+  "severity": {
+    "critical": "Critică",
+    "high": "Ridicată",
+    "medium": "Medie",
+    "low": "Scăzută",
+    "none": "Niciuna"
+  },
+  "summary": {
+    "total": "Total",
+    "critical": "Critice",
+    "high": "Ridicate",
+    "medium": "Medii",
+    "low": "Scăzute"
+  },
+  "filter": {
+    "all": "Toate",
+    "searchPlaceholder": "Căutați după numele aplicației sau ID-ul CVE...",
+    "noResults": "Nicio vulnerabilitate nu corespunde filtrelor curente"
+  },
+  "error": {
+    "title": "Încărcarea vulnerabilităților a eșuat"
+  },
+  "card": {
+    "installed": "Instalată: {{version}}",
+    "fixAvailable": "Remediere: {{version}}",
+    "noFix": "Nicio remediere disponibilă",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Detectată prima dată: {{date}}",
+    "lastScanned": "Ultima scanare: {{date}}",
+    "viewDetails": "Vizualizați detaliile CVE",
+    "checkForUpdates": "Verificați actualizările"
+  },
+  "pagination": {
+    "previous": "Anterior",
+    "next": "Următor",
+    "page": "Pagina {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Încărcarea datelor despre vulnerabilități a eșuat"
+  }
+}

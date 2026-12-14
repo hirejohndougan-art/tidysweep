@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Monitor de filtraciones",
+  "pageDescription": "Compruebe si sus direcciones de correo electrónico han quedado expuestas en filtraciones de datos conocidas",
+  "loading": "Cargando datos de filtraciones...",
+  "summary": {
+    "totalBreaches": "Total de filtraciones",
+    "unacknowledged": "Nuevas",
+    "emailsMonitored": "Correos supervisados"
+  },
+  "addEmail": {
+    "placeholder": "Introduzca una dirección de correo electrónico",
+    "button": "Añadir correo",
+    "adding": "Añadiendo..."
+  },
+  "toast": {
+    "fetchFailed": "No se pudieron cargar los datos de filtraciones",
+    "addFailed": "No se pudo añadir el correo",
+    "removeFailed": "No se pudo eliminar el correo",
+    "invalidEmail": "Introduzca una dirección de correo electrónico válida",
+    "limitReached": "Se alcanzó el límite de correos de su plan",
+    "acknowledged": "Las filtraciones se marcaron como revisadas",
+    "acknowledgeFailed": "No se pudieron marcar las filtraciones como revisadas"
+  },
+  "emptyState": {
+    "noEmails": "No hay correos supervisados",
+    "noEmailsDesc": "Añada una dirección de correo electrónico para comprobar filtraciones de datos anteriores y supervisar continuamente nuevas fugas.",
+    "allClear": "Todo en orden",
+    "allClearDesc": "Ninguno de sus correos supervisados se ha encontrado en filtraciones de datos conocidas.",
+    "noBreachesForEmail": "No se encontraron filtraciones para este correo",
+    "selectEmail": "Seleccione un correo de la lista para ver los detalles de la filtración"
+  },
+  "error": {
+    "title": "No se pudieron cargar los datos de filtraciones"
+  },
+  "emailList": {
+    "breaches": "{{count}} filtración",
+    "breaches_other": "{{count}} filtraciones",
+    "newBreaches": "{{count}} nuevas",
+    "noBreaches": "Sin filtraciones",
+    "checking": "Comprobando...",
+    "paused": "En pausa",
+    "remove": "Eliminar correo",
+    "lastChecked": "Comprobado {{date}}"
+  },
+  "table": {
+    "email": "Correo",
+    "breach": "Filtración",
+    "date": "Fecha",
+    "accounts": "Cuentas",
+    "data": "Datos comprometidos",
+    "status": "Estado",
+    "actions": "",
+    "new": "Nueva",
+    "reviewed": "Revisada",
+    "sensitive": "Filtración sensible",
+    "verified": "Verificada",
+    "unverified": "No verificada"
+  },
+  "filter": {
+    "allEmails": "Todos los correos"
+  },
+  "actions": {
+    "acknowledge": "Marcar como revisada",
+    "acknowledgeTooltip": "Marque esta filtración como vista para que deje de aparecer como nueva o de activar notificaciones",
+    "acknowledgeAll": "Marcar todo como revisado",
+    "acknowledgeAllTooltip": "Marque todas las filtraciones no revisadas como vistas"
+  },
+  "refetchButton": "Actualizar"
+}

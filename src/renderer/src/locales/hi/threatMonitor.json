@@ -1,0 +1,19 @@
+{
+  "pageTitle": "खतरा मॉनिटर",
+  "loading": "लोड हो रहा है...",
+  "statusBar": {
+    "blacklistVersion": "ब्लैकलिस्ट",
+    "connectionsScanned": "कनेक्शन {{time}} स्कैन किए गए",
+    "dnsScanned": "DNS {{time}} स्कैन किया गया",
+    "threatsDetected": "{{count}} खतरा पाया गया",
+    "threatsDetectedPlural": "{{count}} खतरे पाए गए",
+    "noThreatsDetected": "कोई खतरा नहीं पाया गया"
+  },
+  "allClear": {
+    "title": "सब ठीक है",
+    "description": "कोई संदिग्ध कनेक्शन या DNS प्रविष्टियाँ नहीं पाई गईं। मॉनिटर पृष्ठभूमि में स्कैन करना जारी रखता है।"
+  },
+  "flaggedConnections": "चिह्नित कनेक्शन",
+  "flaggedDnsEntries": "चिह्नित DNS प्रविष्टियाँ",
+  "connectionPid": "PID {{pid}}"
+}

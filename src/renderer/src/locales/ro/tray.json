@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Deschide Tidy & Sweep",
+  "quit": "Ieșire",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Activitate programată",
+  "scheduledTaskNotificationBody": "Se rulează „{{name}}”...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Scanare finalizată",
+  "scanCompleteNotificationBody": "Au fost găsite {{itemCount}} elemente ({{sizeMB}} MB) care pot fi curățate.",
+  "scheduledScanName": "Scanare programată",
+  "rendererStartupFailureTitle": "Tidy & Sweep nu a putut porni",
+  "rendererStartupFailureMessage": "Tidy & Sweep nu a putut porni interfața și trebuie să se închidă. Includeți fișierul jurnal indicat mai jos când raportați această problemă."
+}

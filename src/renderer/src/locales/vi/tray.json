@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Mở Tidy & Sweep",
+  "quit": "Thoát",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Tác vụ theo lịch",
+  "scheduledTaskNotificationBody": "Đang chạy \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Quét hoàn tất",
+  "scanCompleteNotificationBody": "Đã tìm thấy {{itemCount}} mục ({{sizeMB}} MB) có thể dọn dẹp.",
+  "scheduledScanName": "Quét theo lịch",
+  "rendererStartupFailureTitle": "Không thể khởi động Tidy & Sweep",
+  "rendererStartupFailureMessage": "Tidy & Sweep không thể khởi động giao diện và cần đóng lại. Vui lòng đính kèm tệp nhật ký được hiển thị bên dưới khi báo cáo sự cố này."
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/rules.schema.json",
+  "type": "steam",
+  "libraries": [
+    "${APP_SUPPORT}/Steam"
+  ]
+}

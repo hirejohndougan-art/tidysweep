@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Παρακολούθηση απειλών",
+  "loading": "Φόρτωση...",
+  "statusBar": {
+    "blacklistVersion": "Μαύρη λίστα",
+    "connectionsScanned": "Συνδέσεις που σαρώθηκαν {{time}}",
+    "dnsScanned": "DNS που σαρώθηκαν {{time}}",
+    "threatsDetected": "Εντοπίστηκε {{count}} απειλή",
+    "threatsDetectedPlural": "Εντοπίστηκαν {{count}} απειλές",
+    "noThreatsDetected": "Δεν εντοπίστηκαν απειλές"
+  },
+  "allClear": {
+    "title": "Όλα καθαρά",
+    "description": "Δεν εντοπίστηκαν ύποπτες συνδέσεις ή καταχωρίσεις DNS. Η παρακολούθηση συνεχίζει τη σάρωση στο παρασκήνιο."
+  },
+  "flaggedConnections": "Επισημασμένες συνδέσεις",
+  "flaggedDnsEntries": "Επισημασμένες καταχωρίσεις DNS",
+  "connectionPid": "PID {{pid}}"
+}

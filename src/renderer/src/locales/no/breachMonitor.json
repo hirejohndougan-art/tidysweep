@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Bruddsovervåking",
+  "pageDescription": "Kontroller om e-postadressene dine har blitt eksponert i kjente databrudd",
+  "loading": "Laster inn data om databrudd...",
+  "summary": {
+    "totalBreaches": "Totalt antall databrudd",
+    "unacknowledged": "Nye",
+    "emailsMonitored": "Overvåkede e-postadresser"
+  },
+  "addEmail": {
+    "placeholder": "Skriv inn en e-postadresse",
+    "button": "Legg til e-postadresse",
+    "adding": "Legger til..."
+  },
+  "toast": {
+    "fetchFailed": "Kunne ikke laste inn data om databrudd",
+    "addFailed": "Kunne ikke legge til e-postadresse",
+    "removeFailed": "Kunne ikke fjerne e-postadresse",
+    "invalidEmail": "Skriv inn en gyldig e-postadresse",
+    "limitReached": "Grensen for e-postadresser er nådd for abonnementet ditt",
+    "acknowledged": "Databrudd er merket som gjennomgått",
+    "acknowledgeFailed": "Kunne ikke bekrefte databrudd"
+  },
+  "emptyState": {
+    "noEmails": "Ingen e-postadresser overvåkes",
+    "noEmailsDesc": "Legg til en e-postadresse for å kontrollere tidligere databrudd og overvåke kontinuerlig for nye lekkasjer.",
+    "allClear": "Alt er i orden",
+    "allClearDesc": "Ingen av de overvåkede e-postadressene dine er funnet i noen kjente databrudd.",
+    "noBreachesForEmail": "Ingen databrudd funnet for denne e-postadressen",
+    "selectEmail": "Velg en e-postadresse fra listen for å vise detaljer om databrudd"
+  },
+  "error": {
+    "title": "Kunne ikke laste inn data om databrudd"
+  },
+  "emailList": {
+    "breaches": "{{count}} databrudd",
+    "breaches_other": "{{count}} databrudd",
+    "newBreaches": "{{count}} nye",
+    "noBreaches": "Ingen databrudd",
+    "checking": "Kontrollerer...",
+    "paused": "Satt på pause",
+    "remove": "Fjern e-postadresse",
+    "lastChecked": "Kontrollert {{date}}"
+  },
+  "table": {
+    "email": "E-post",
+    "breach": "Databrudd",
+    "date": "Dato",
+    "accounts": "Kontoer",
+    "data": "Kompromitterte data",
+    "status": "Status",
+    "actions": "",
+    "new": "Ny",
+    "reviewed": "Gjennomgått",
+    "sensitive": "Sensitivt databrudd",
+    "verified": "Bekreftet",
+    "unverified": "Ubekreftet"
+  },
+  "filter": {
+    "allEmails": "Alle e-postadresser"
+  },
+  "actions": {
+    "acknowledge": "Merk som gjennomgått",
+    "acknowledgeTooltip": "Merk dette databruddet som sett, slik at det ikke lenger vises som nytt eller utløser varsler",
+    "acknowledgeAll": "Merk alle som gjennomgått",
+    "acknowledgeAllTooltip": "Merk alle ugjennomgåtte databrudd som sett"
+  },
+  "refetchButton": "Oppdater"
+}

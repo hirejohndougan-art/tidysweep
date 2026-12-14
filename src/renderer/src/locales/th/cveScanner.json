@@ -1,0 +1,47 @@
+{
+  "pageTitle": "ช่องโหว่",
+  "refetchButton": "รีเฟรช",
+  "emptyState": {
+    "title": "ไม่พบช่องโหว่"
+  },
+  "severity": {
+    "critical": "ร้ายแรงมาก",
+    "high": "สูง",
+    "medium": "ปานกลาง",
+    "low": "ต่ำ",
+    "none": "ไม่มี"
+  },
+  "summary": {
+    "total": "ทั้งหมด",
+    "critical": "ร้ายแรงมาก",
+    "high": "สูง",
+    "medium": "ปานกลาง",
+    "low": "ต่ำ"
+  },
+  "filter": {
+    "all": "ทั้งหมด",
+    "searchPlaceholder": "ค้นหาตามชื่อแอปหรือรหัส CVE...",
+    "noResults": "ไม่มีช่องโหว่ที่ตรงกับตัวกรองปัจจุบันของคุณ"
+  },
+  "error": {
+    "title": "โหลดข้อมูลช่องโหว่ไม่สำเร็จ"
+  },
+  "card": {
+    "installed": "ติดตั้งอยู่: {{version}}",
+    "fixAvailable": "การแก้ไข: {{version}}",
+    "noFix": "ไม่มีการแก้ไขที่พร้อมใช้งาน",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "ตรวจพบครั้งแรก: {{date}}",
+    "lastScanned": "สแกนล่าสุด: {{date}}",
+    "viewDetails": "ดูรายละเอียด CVE",
+    "checkForUpdates": "ตรวจหาการอัปเดต"
+  },
+  "pagination": {
+    "previous": "ก่อนหน้า",
+    "next": "ถัดไป",
+    "page": "หน้า {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "โหลดข้อมูลช่องโหว่ไม่สำเร็จ"
+  }
+}

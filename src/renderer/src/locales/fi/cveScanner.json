@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Haavoittuvuudet",
+  "refetchButton": "Päivitä",
+  "emptyState": {
+    "title": "Haavoittuvuuksia ei havaittu"
+  },
+  "severity": {
+    "critical": "Kriittinen",
+    "high": "Korkea",
+    "medium": "Keskitaso",
+    "low": "Matala",
+    "none": "Ei mitään"
+  },
+  "summary": {
+    "total": "Yhteensä",
+    "critical": "Kriittinen",
+    "high": "Korkea",
+    "medium": "Keskitaso",
+    "low": "Matala"
+  },
+  "filter": {
+    "all": "Kaikki",
+    "searchPlaceholder": "Hae sovelluksen nimellä tai CVE-tunnuksella...",
+    "noResults": "Nykyisillä suodattimilla ei löytynyt haavoittuvuuksia"
+  },
+  "error": {
+    "title": "Haavoittuvuuksien lataaminen epäonnistui"
+  },
+  "card": {
+    "installed": "Asennettu: {{version}}",
+    "fixAvailable": "Korjaus: {{version}}",
+    "noFix": "Korjausta ei ole saatavilla",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Havaittu ensimmäisen kerran: {{date}}",
+    "lastScanned": "Tarkistettu viimeksi: {{date}}",
+    "viewDetails": "Näytä CVE-tiedot",
+    "checkForUpdates": "Tarkista päivitykset"
+  },
+  "pagination": {
+    "previous": "Edellinen",
+    "next": "Seuraava",
+    "page": "Sivu {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Haavoittuvuustietojen lataaminen epäonnistui"
+  }
+}

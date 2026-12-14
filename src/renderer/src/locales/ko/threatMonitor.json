@@ -1,0 +1,19 @@
+{
+  "pageTitle": "위협 모니터",
+  "loading": "로드 중...",
+  "statusBar": {
+    "blacklistVersion": "블랙리스트",
+    "connectionsScanned": "연결 검사 {{time}}",
+    "dnsScanned": "DNS 검사 {{time}}",
+    "threatsDetected": "위협 {{count}}개 감지됨",
+    "threatsDetectedPlural": "위협 {{count}}개 감지됨",
+    "noThreatsDetected": "감지된 위협 없음"
+  },
+  "allClear": {
+    "title": "이상 없음",
+    "description": "의심스러운 연결이나 DNS 항목이 감지되지 않았습니다. 모니터는 백그라운드에서 계속 검사합니다."
+  },
+  "flaggedConnections": "표시된 연결",
+  "flaggedDnsEntries": "표시된 DNS 항목",
+  "connectionPid": "PID {{pid}}"
+}

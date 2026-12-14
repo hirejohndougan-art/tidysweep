@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Tidy & Sweep openen",
+  "quit": "Afsluiten",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Geplande taak",
+  "scheduledTaskNotificationBody": "\"{{name}}\" wordt uitgevoerd...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Scan voltooid",
+  "scanCompleteNotificationBody": "{{itemCount}} items ({{sizeMB}} MB) gevonden die kunnen worden opgeschoond.",
+  "scheduledScanName": "Geplande scan",
+  "rendererStartupFailureTitle": "Tidy & Sweep kon niet starten",
+  "rendererStartupFailureMessage": "Tidy & Sweep kon de interface niet starten en moet worden afgesloten. Voeg het hieronder vermelde logbestand toe wanneer je dit probleem meldt."
+}

@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitor hrozeb",
+  "loading": "Načítání...",
+  "statusBar": {
+    "blacklistVersion": "Blacklist",
+    "connectionsScanned": "Připojení zkontrolována {{time}}",
+    "dnsScanned": "DNS zkontrolováno {{time}}",
+    "threatsDetected": "Zjištěna {{count}} hrozba",
+    "threatsDetectedPlural": "Zjištěno {{count}} hrozeb",
+    "noThreatsDetected": "Nebyly zjištěny žádné hrozby"
+  },
+  "allClear": {
+    "title": "Vše v pořádku",
+    "description": "Nebyly zjištěny žádné podezřelé připojení ani záznamy DNS. Monitor pokračuje ve skenování na pozadí."
+  },
+  "flaggedConnections": "Označená připojení",
+  "flaggedDnsEntries": "Označené záznamy DNS",
+  "connectionPid": "PID {{pid}}"
+}

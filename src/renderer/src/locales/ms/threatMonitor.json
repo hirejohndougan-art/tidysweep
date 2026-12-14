@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Pemantau Ancaman",
+  "loading": "Memuatkan...",
+  "statusBar": {
+    "blacklistVersion": "Senarai hitam",
+    "connectionsScanned": "Sambungan diimbas {{time}}",
+    "dnsScanned": "DNS diimbas {{time}}",
+    "threatsDetected": "{{count}} ancaman dikesan",
+    "threatsDetectedPlural": "{{count}} ancaman dikesan",
+    "noThreatsDetected": "Tiada ancaman dikesan"
+  },
+  "allClear": {
+    "title": "Semuanya selamat",
+    "description": "Tiada sambungan atau entri DNS yang mencurigakan telah dikesan. Pemantau terus mengimbas di latar belakang."
+  },
+  "flaggedConnections": "Sambungan Ditandai",
+  "flaggedDnsEntries": "Entri DNS Ditandai",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,19 @@
+{
+  "pageTitle": "مراقب التهديدات",
+  "loading": "جارٍ التحميل...",
+  "statusBar": {
+    "blacklistVersion": "القائمة السوداء",
+    "connectionsScanned": "تم فحص الاتصالات {{time}}",
+    "dnsScanned": "تم فحص DNS {{time}}",
+    "threatsDetected": "تم اكتشاف {{count}} تهديد",
+    "threatsDetectedPlural": "تم اكتشاف {{count}} تهديدات",
+    "noThreatsDetected": "لم يتم اكتشاف أي تهديدات"
+  },
+  "allClear": {
+    "title": "لا توجد تهديدات",
+    "description": "لم يتم اكتشاف أي اتصالات أو إدخالات DNS مشبوهة. يواصل المراقب الفحص في الخلفية."
+  },
+  "flaggedConnections": "الاتصالات التي تم وضع علامة عليها",
+  "flaggedDnsEntries": "إدخالات DNS التي تم وضع علامة عليها",
+  "connectionPid": "PID {{pid}}"
+}

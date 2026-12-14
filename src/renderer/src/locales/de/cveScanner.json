@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Sicherheitslücken",
+  "refetchButton": "Aktualisieren",
+  "emptyState": {
+    "title": "Keine Sicherheitslücken erkannt"
+  },
+  "severity": {
+    "critical": "Kritisch",
+    "high": "Hoch",
+    "medium": "Mittel",
+    "low": "Niedrig",
+    "none": "Keine"
+  },
+  "summary": {
+    "total": "Gesamt",
+    "critical": "Kritisch",
+    "high": "Hoch",
+    "medium": "Mittel",
+    "low": "Niedrig"
+  },
+  "filter": {
+    "all": "Alle",
+    "searchPlaceholder": "Nach App-Name oder CVE-ID suchen...",
+    "noResults": "Keine Sicherheitslücken entsprechen den aktuellen Filtern"
+  },
+  "error": {
+    "title": "Sicherheitslücken konnten nicht geladen werden"
+  },
+  "card": {
+    "installed": "Installiert: {{version}}",
+    "fixAvailable": "Behebung: {{version}}",
+    "noFix": "Keine Behebung verfügbar",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Zuerst erkannt: {{date}}",
+    "lastScanned": "Zuletzt gescannt: {{date}}",
+    "viewDetails": "CVE-Details anzeigen",
+    "checkForUpdates": "Nach Updates suchen"
+  },
+  "pagination": {
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page": "Seite {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Daten zu Sicherheitslücken konnten nicht geladen werden"
+  }
+}

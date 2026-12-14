@@ -1,0 +1,69 @@
+{
+  "pageTitle": "İhlal İzleyici",
+  "pageDescription": "E-posta adreslerinizin bilinen veri ihlallerinde açığa çıkıp çıkmadığını kontrol edin",
+  "loading": "İhlal verileri yükleniyor...",
+  "summary": {
+    "totalBreaches": "Toplam İhlal",
+    "unacknowledged": "Yeni",
+    "emailsMonitored": "İzlenen E-postalar"
+  },
+  "addEmail": {
+    "placeholder": "Bir e-posta adresi girin",
+    "button": "E-posta Ekle",
+    "adding": "Ekleniyor..."
+  },
+  "toast": {
+    "fetchFailed": "İhlal verileri yüklenemedi",
+    "addFailed": "E-posta eklenemedi",
+    "removeFailed": "E-posta kaldırılamadı",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin",
+    "limitReached": "Planınız için e-posta sınırına ulaşıldı",
+    "acknowledged": "İhlaller incelendi olarak işaretlendi",
+    "acknowledgeFailed": "İhlaller onaylanamadı"
+  },
+  "emptyState": {
+    "noEmails": "İzlenen e-posta yok",
+    "noEmailsDesc": "Geçmiş veri ihlallerini kontrol etmek ve yeni sızıntıları sürekli izlemek için bir e-posta adresi ekleyin.",
+    "allClear": "Sorun yok",
+    "allClearDesc": "İzlenen e-posta adreslerinizin hiçbiri bilinen veri ihlallerinde bulunmadı.",
+    "noBreachesForEmail": "Bu e-posta için ihlal bulunamadı",
+    "selectEmail": "İhlal ayrıntılarını görüntülemek için listeden bir e-posta seçin"
+  },
+  "error": {
+    "title": "İhlal verileri yüklenemedi"
+  },
+  "emailList": {
+    "breaches": "{{count}} ihlal",
+    "breaches_other": "{{count}} ihlal",
+    "newBreaches": "{{count}} yeni",
+    "noBreaches": "İhlal yok",
+    "checking": "Kontrol ediliyor...",
+    "paused": "Duraklatıldı",
+    "remove": "E-postayı kaldır",
+    "lastChecked": "{{date}} tarihinde kontrol edildi"
+  },
+  "table": {
+    "email": "E-posta",
+    "breach": "İhlal",
+    "date": "Tarih",
+    "accounts": "Hesaplar",
+    "data": "Ele Geçirilen Veriler",
+    "status": "Durum",
+    "actions": "",
+    "new": "Yeni",
+    "reviewed": "İncelendi",
+    "sensitive": "Hassas İhlal",
+    "verified": "Doğrulandı",
+    "unverified": "Doğrulanmadı"
+  },
+  "filter": {
+    "allEmails": "Tüm e-postalar"
+  },
+  "actions": {
+    "acknowledge": "İncelendi olarak işaretle",
+    "acknowledgeTooltip": "Bu ihlali görüldü olarak işaretleyin; böylece artık yeni olarak görünmez veya bildirim tetiklemez",
+    "acknowledgeAll": "Tümünü incelendi olarak işaretle",
+    "acknowledgeAllTooltip": "İncelenmemiş tüm ihlalleri görüldü olarak işaretleyin"
+  },
+  "refetchButton": "Yenile"
+}

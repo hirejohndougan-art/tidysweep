@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Buka Tidy & Sweep",
+  "quit": "Keluar",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Tugas Berjadual",
+  "scheduledTaskNotificationBody": "Menjalankan \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Imbasan Selesai",
+  "scanCompleteNotificationBody": "Menemui {{itemCount}} item ({{sizeMB}} MB) yang boleh dibersihkan.",
+  "scheduledScanName": "Imbasan Berjadual",
+  "rendererStartupFailureTitle": "Tidy & Sweep tidak dapat dimulakan",
+  "rendererStartupFailureMessage": "Tidy & Sweep tidak dapat memulakan antara mukanya dan perlu ditutup. Sila sertakan fail log yang ditunjukkan di bawah semasa melaporkan masalah ini."
+}

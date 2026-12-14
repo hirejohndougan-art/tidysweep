@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Breach-Monitor",
+  "pageDescription": "Prüfen Sie, ob Ihre E-Mail-Adressen in bekannten Datenschutzverletzungen offengelegt wurden",
+  "loading": "Breach-Daten werden geladen...",
+  "summary": {
+    "totalBreaches": "Datenschutzverletzungen insgesamt",
+    "unacknowledged": "Neu",
+    "emailsMonitored": "Überwachte E-Mails"
+  },
+  "addEmail": {
+    "placeholder": "E-Mail-Adresse eingeben",
+    "button": "E-Mail hinzufügen",
+    "adding": "Wird hinzugefügt..."
+  },
+  "toast": {
+    "fetchFailed": "Breach-Daten konnten nicht geladen werden",
+    "addFailed": "E-Mail konnte nicht hinzugefügt werden",
+    "removeFailed": "E-Mail konnte nicht entfernt werden",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "limitReached": "E-Mail-Limit für Ihren Tarif erreicht",
+    "acknowledged": "Datenschutzverletzungen als überprüft markiert",
+    "acknowledgeFailed": "Datenschutzverletzungen konnten nicht als überprüft markiert werden"
+  },
+  "emptyState": {
+    "noEmails": "Keine E-Mails werden überwacht",
+    "noEmailsDesc": "Fügen Sie eine E-Mail-Adresse hinzu, um nach früheren Datenschutzverletzungen zu suchen und fortlaufend auf neue Leaks zu überwachen.",
+    "allClear": "Alles in Ordnung",
+    "allClearDesc": "Keine Ihrer überwachten E-Mail-Adressen wurde in bekannten Datenschutzverletzungen gefunden.",
+    "noBreachesForEmail": "Für diese E-Mail wurden keine Datenschutzverletzungen gefunden",
+    "selectEmail": "Wählen Sie eine E-Mail aus der Liste aus, um Details zur Datenschutzverletzung anzuzeigen"
+  },
+  "error": {
+    "title": "Breach-Daten konnten nicht geladen werden"
+  },
+  "emailList": {
+    "breaches": "{{count}} Datenschutzverletzung",
+    "breaches_other": "{{count}} Datenschutzverletzungen",
+    "newBreaches": "{{count}} neu",
+    "noBreaches": "Keine Datenschutzverletzungen",
+    "checking": "Wird geprüft...",
+    "paused": "Pausiert",
+    "remove": "E-Mail entfernen",
+    "lastChecked": "Geprüft am {{date}}"
+  },
+  "table": {
+    "email": "E-Mail",
+    "breach": "Datenschutzverletzung",
+    "date": "Datum",
+    "accounts": "Konten",
+    "data": "Kompromittierte Daten",
+    "status": "Status",
+    "actions": "",
+    "new": "Neu",
+    "reviewed": "Überprüft",
+    "sensitive": "Sensible Datenschutzverletzung",
+    "verified": "Verifiziert",
+    "unverified": "Nicht verifiziert"
+  },
+  "filter": {
+    "allEmails": "Alle E-Mails"
+  },
+  "actions": {
+    "acknowledge": "Als überprüft markieren",
+    "acknowledgeTooltip": "Markieren Sie diese Datenschutzverletzung als gesehen, damit sie nicht mehr als neu angezeigt wird oder Benachrichtigungen auslöst",
+    "acknowledgeAll": "Alle als überprüft markieren",
+    "acknowledgeAllTooltip": "Markieren Sie alle noch nicht überprüften Datenschutzverletzungen als gesehen"
+  },
+  "refetchButton": "Aktualisieren"
+}

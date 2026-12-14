@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Monitor úniků dat",
+  "pageDescription": "Zkontrolujte, zda vaše e-mailové adresy nebyly vystaveny známým únikům dat",
+  "loading": "Načítání údajů o únicích dat...",
+  "summary": {
+    "totalBreaches": "Celkem úniků dat",
+    "unacknowledged": "Nové",
+    "emailsMonitored": "Sledované e-maily"
+  },
+  "addEmail": {
+    "placeholder": "Zadejte e-mailovou adresu",
+    "button": "Přidat e-mail",
+    "adding": "Přidávání..."
+  },
+  "toast": {
+    "fetchFailed": "Nepodařilo se načíst údaje o únicích dat",
+    "addFailed": "Nepodařilo se přidat e-mail",
+    "removeFailed": "Nepodařilo se odebrat e-mail",
+    "invalidEmail": "Zadejte platnou e-mailovou adresu",
+    "limitReached": "Byl dosažen limit e-mailů pro váš tarif",
+    "acknowledged": "Úniky dat byly označeny jako zkontrolované",
+    "acknowledgeFailed": "Nepodařilo se potvrdit úniky dat"
+  },
+  "emptyState": {
+    "noEmails": "Nejsou sledovány žádné e-maily",
+    "noEmailsDesc": "Přidejte e-mailovou adresu, abyste mohli zkontrolovat minulé úniky dat a průběžně sledovat nové úniky.",
+    "allClear": "Vše v pořádku",
+    "allClearDesc": "Žádný z vašich sledovaných e-mailů nebyl nalezen v žádném známém úniku dat.",
+    "noBreachesForEmail": "Pro tento e-mail nebyly nalezeny žádné úniky dat",
+    "selectEmail": "Vyberte e-mail ze seznamu pro zobrazení podrobností o úniku dat"
+  },
+  "error": {
+    "title": "Nepodařilo se načíst údaje o únicích dat"
+  },
+  "emailList": {
+    "breaches": "{{count}} únik dat",
+    "breaches_other": "{{count}} úniků dat",
+    "newBreaches": "{{count}} nových",
+    "noBreaches": "Žádné úniky dat",
+    "checking": "Kontrola...",
+    "paused": "Pozastaveno",
+    "remove": "Odebrat e-mail",
+    "lastChecked": "Zkontrolováno {{date}}"
+  },
+  "table": {
+    "email": "E-mail",
+    "breach": "Únik dat",
+    "date": "Datum",
+    "accounts": "Účty",
+    "data": "Kompromitovaná data",
+    "status": "Stav",
+    "actions": "",
+    "new": "Nové",
+    "reviewed": "Zkontrolováno",
+    "sensitive": "Citlivý únik dat",
+    "verified": "Ověřeno",
+    "unverified": "Neověřeno"
+  },
+  "filter": {
+    "allEmails": "Všechny e-maily"
+  },
+  "actions": {
+    "acknowledge": "Označit jako zkontrolované",
+    "acknowledgeTooltip": "Označte tento únik dat jako zobrazený, aby se již nezobrazoval jako nový ani nespouštěl oznámení",
+    "acknowledgeAll": "Označit vše jako zkontrolované",
+    "acknowledgeAllTooltip": "Označte všechny nezkontrolované úniky dat jako zobrazené"
+  },
+  "refetchButton": "Obnovit"
+}

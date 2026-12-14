@@ -1,0 +1,19 @@
+{
+  "pageTitle": "ตัวตรวจสอบภัยคุกคาม",
+  "loading": "กำลังโหลด...",
+  "statusBar": {
+    "blacklistVersion": "บัญชีดำ",
+    "connectionsScanned": "สแกนการเชื่อมต่อแล้ว {{time}}",
+    "dnsScanned": "สแกน DNS แล้ว {{time}}",
+    "threatsDetected": "ตรวจพบภัยคุกคาม {{count}} รายการ",
+    "threatsDetectedPlural": "ตรวจพบภัยคุกคาม {{count}} รายการ",
+    "noThreatsDetected": "ไม่พบภัยคุกคาม"
+  },
+  "allClear": {
+    "title": "ปลอดภัย",
+    "description": "ไม่พบการเชื่อมต่อหรือรายการ DNS ที่น่าสงสัย ตัวตรวจสอบจะสแกนต่อไปในเบื้องหลัง"
+  },
+  "flaggedConnections": "การเชื่อมต่อที่ถูกทำเครื่องหมาย",
+  "flaggedDnsEntries": "รายการ DNS ที่ถูกทำเครื่องหมาย",
+  "connectionPid": "PID {{pid}}"
+}

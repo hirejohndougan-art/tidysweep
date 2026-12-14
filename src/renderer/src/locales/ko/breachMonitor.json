@@ -1,0 +1,69 @@
+{
+  "pageTitle": "유출 모니터",
+  "pageDescription": "이메일 주소가 알려진 데이터 유출에 노출되었는지 확인합니다",
+  "loading": "유출 데이터를 불러오는 중...",
+  "summary": {
+    "totalBreaches": "총 유출 건수",
+    "unacknowledged": "신규",
+    "emailsMonitored": "모니터링 중인 이메일"
+  },
+  "addEmail": {
+    "placeholder": "이메일 주소 입력",
+    "button": "이메일 추가",
+    "adding": "추가하는 중..."
+  },
+  "toast": {
+    "fetchFailed": "유출 데이터를 불러오지 못했습니다",
+    "addFailed": "이메일을 추가하지 못했습니다",
+    "removeFailed": "이메일을 제거하지 못했습니다",
+    "invalidEmail": "유효한 이메일 주소를 입력하세요",
+    "limitReached": "현재 요금제의 이메일 한도에 도달했습니다",
+    "acknowledged": "유출이 검토됨으로 표시되었습니다",
+    "acknowledgeFailed": "유출을 검토됨으로 표시하지 못했습니다"
+  },
+  "emptyState": {
+    "noEmails": "모니터링 중인 이메일이 없습니다",
+    "noEmailsDesc": "이메일 주소를 추가하여 과거 데이터 유출 여부를 확인하고 새로운 유출을 지속적으로 모니터링하세요.",
+    "allClear": "이상 없음",
+    "allClearDesc": "모니터링 중인 이메일은 알려진 데이터 유출에서 발견되지 않았습니다.",
+    "noBreachesForEmail": "이 이메일에 대한 유출이 발견되지 않았습니다",
+    "selectEmail": "목록에서 이메일을 선택하여 유출 세부 정보를 확인하세요"
+  },
+  "error": {
+    "title": "유출 데이터를 불러오지 못했습니다"
+  },
+  "emailList": {
+    "breaches": "유출 {{count}}건",
+    "breaches_other": "유출 {{count}}건",
+    "newBreaches": "신규 {{count}}건",
+    "noBreaches": "유출 없음",
+    "checking": "확인하는 중...",
+    "paused": "일시 중지됨",
+    "remove": "이메일 제거",
+    "lastChecked": "{{date}}에 확인함"
+  },
+  "table": {
+    "email": "이메일",
+    "breach": "유출",
+    "date": "날짜",
+    "accounts": "계정 수",
+    "data": "유출된 데이터",
+    "status": "상태",
+    "actions": "",
+    "new": "신규",
+    "reviewed": "검토됨",
+    "sensitive": "민감한 유출",
+    "verified": "확인됨",
+    "unverified": "확인되지 않음"
+  },
+  "filter": {
+    "allEmails": "모든 이메일"
+  },
+  "actions": {
+    "acknowledge": "검토됨으로 표시",
+    "acknowledgeTooltip": "이 유출을 확인한 것으로 표시하여 더 이상 신규로 표시되거나 알림을 발생시키지 않도록 합니다",
+    "acknowledgeAll": "모두 검토됨으로 표시",
+    "acknowledgeAllTooltip": "검토되지 않은 모든 유출을 확인한 것으로 표시합니다"
+  },
+  "refetchButton": "새로 고침"
+}

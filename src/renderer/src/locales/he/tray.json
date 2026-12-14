@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "פתח את Tidy & Sweep",
+  "quit": "יציאה",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - משימה מתוזמנת",
+  "scheduledTaskNotificationBody": "מפעיל את \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - הסריקה הושלמה",
+  "scanCompleteNotificationBody": "נמצאו {{itemCount}} פריטים ({{sizeMB}} MB) שניתן לנקות.",
+  "scheduledScanName": "סריקה מתוזמנת",
+  "rendererStartupFailureTitle": "לא ניתן להפעיל את Tidy & Sweep",
+  "rendererStartupFailureMessage": "Tidy & Sweep לא הצליח להפעיל את הממשק שלו ועליו להיסגר. יש לצרף את קובץ היומן שמופיע למטה בעת דיווח על הבעיה."
+}

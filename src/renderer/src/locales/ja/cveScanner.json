@@ -1,0 +1,47 @@
+{
+  "pageTitle": "脆弱性",
+  "refetchButton": "更新",
+  "emptyState": {
+    "title": "脆弱性は検出されませんでした"
+  },
+  "severity": {
+    "critical": "重大",
+    "high": "高",
+    "medium": "中",
+    "low": "低",
+    "none": "なし"
+  },
+  "summary": {
+    "total": "合計",
+    "critical": "重大",
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "filter": {
+    "all": "すべて",
+    "searchPlaceholder": "アプリ名または CVE ID で検索...",
+    "noResults": "現在のフィルターに一致する脆弱性はありません"
+  },
+  "error": {
+    "title": "脆弱性の読み込みに失敗しました"
+  },
+  "card": {
+    "installed": "インストール済み: {{version}}",
+    "fixAvailable": "修正: {{version}}",
+    "noFix": "利用可能な修正はありません",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "初回検出: {{date}}",
+    "lastScanned": "最終スキャン: {{date}}",
+    "viewDetails": "CVE の詳細を表示",
+    "checkForUpdates": "更新プログラムを確認"
+  },
+  "pagination": {
+    "previous": "前へ",
+    "next": "次へ",
+    "page": "{{current}} ページ"
+  },
+  "toast": {
+    "fetchFailed": "脆弱性データの読み込みに失敗しました"
+  }
+}

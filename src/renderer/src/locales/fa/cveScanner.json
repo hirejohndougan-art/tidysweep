@@ -1,0 +1,47 @@
+{
+  "pageTitle": "آسیب‌پذیری‌های امنیتی",
+  "refetchButton": "تازه‌سازی",
+  "emptyState": {
+    "title": "هیچ آسیب‌پذیری امنیتی شناسایی نشد"
+  },
+  "severity": {
+    "critical": "بحرانی",
+    "high": "زیاد",
+    "medium": "متوسط",
+    "low": "کم",
+    "none": "بدون درجهٔ خطر"
+  },
+  "summary": {
+    "total": "مجموع",
+    "critical": "بحرانی",
+    "high": "زیاد",
+    "medium": "متوسط",
+    "low": "کم"
+  },
+  "filter": {
+    "all": "همه",
+    "searchPlaceholder": "جست‌وجو بر اساس نام برنامه یا شناسهٔ CVE…",
+    "noResults": "هیچ آسیب‌پذیری‌ای با فیلترهای فعلی مطابقت ندارد."
+  },
+  "error": {
+    "title": "بارگیری آسیب‌پذیری‌ها ناموفق بود"
+  },
+  "card": {
+    "installed": "نسخهٔ نصب‌شده: {{version}}",
+    "fixAvailable": "نسخهٔ رفع مشکل: {{version}}",
+    "noFix": "هنوز راه‌حلی برای رفع این آسیب‌پذیری ارائه نشده است",
+    "cvss": "امتیاز CVSS: {{score}}",
+    "firstDetected": "تاریخ شناسایی اولیه: {{date}}",
+    "lastScanned": "آخرین اسکن: {{date}}",
+    "viewDetails": "مشاهدهٔ جزئیات CVE",
+    "checkForUpdates": "بررسی به‌روزرسانی‌ها"
+  },
+  "pagination": {
+    "previous": "قبلی",
+    "next": "بعدی",
+    "page": "صفحهٔ {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "بارگیری اطلاعات آسیب‌پذیری‌ها ناموفق بود"
+  }
+}

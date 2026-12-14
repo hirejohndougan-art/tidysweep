@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Trusselovervåking",
+  "loading": "Laster inn...",
+  "statusBar": {
+    "blacklistVersion": "Svarteliste",
+    "connectionsScanned": "Tilkoblinger skannet {{time}}",
+    "dnsScanned": "DNS skannet {{time}}",
+    "threatsDetected": "{{count}} trussel oppdaget",
+    "threatsDetectedPlural": "{{count}} trusler oppdaget",
+    "noThreatsDetected": "Ingen trusler oppdaget"
+  },
+  "allClear": {
+    "title": "Alt er klart",
+    "description": "Ingen mistenkelige tilkoblinger eller DNS-oppføringer er oppdaget. Overvåkingen fortsetter å skanne i bakgrunnen."
+  },
+  "flaggedConnections": "Flaggede tilkoblinger",
+  "flaggedDnsEntries": "Flaggede DNS-oppføringer",
+  "connectionPid": "PID {{pid}}"
+}

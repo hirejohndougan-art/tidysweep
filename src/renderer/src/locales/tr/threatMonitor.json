@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Tehdit İzleyici",
+  "loading": "Yükleniyor...",
+  "statusBar": {
+    "blacklistVersion": "Kara liste",
+    "connectionsScanned": "Bağlantılar {{time}} tarandı",
+    "dnsScanned": "DNS {{time}} tarandı",
+    "threatsDetected": "{{count}} tehdit algılandı",
+    "threatsDetectedPlural": "{{count}} tehdit algılandı",
+    "noThreatsDetected": "Tehdit algılanmadı"
+  },
+  "allClear": {
+    "title": "Her şey normal",
+    "description": "Şüpheli bağlantı veya DNS girdisi algılanmadı. İzleyici arka planda taramaya devam ediyor."
+  },
+  "flaggedConnections": "İşaretlenen Bağlantılar",
+  "flaggedDnsEntries": "İşaretlenen DNS Girdileri",
+  "connectionPid": "PID {{pid}}"
+}

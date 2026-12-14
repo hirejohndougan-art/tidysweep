@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Відкрити Tidy & Sweep",
+  "quit": "Вийти",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Заплановане завдання",
+  "scheduledTaskNotificationBody": "Виконується \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Сканування завершено",
+  "scanCompleteNotificationBody": "Знайдено {{itemCount}} елементів ({{sizeMB}} МБ), які можна очистити.",
+  "scheduledScanName": "Заплановане сканування",
+  "rendererStartupFailureTitle": "Не вдалося запустити Tidy & Sweep",
+  "rendererStartupFailureMessage": "Tidy & Sweep не вдалося запустити інтерфейс, і програма має закритися. Повідомляючи про цю проблему, додайте вказаний нижче файл журналу."
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Kerentanan",
+  "refetchButton": "Segarkan",
+  "emptyState": {
+    "title": "Tidak Ada Kerentanan Terdeteksi"
+  },
+  "severity": {
+    "critical": "Kritis",
+    "high": "Tinggi",
+    "medium": "Sedang",
+    "low": "Rendah",
+    "none": "Tidak ada"
+  },
+  "summary": {
+    "total": "Total",
+    "critical": "Kritis",
+    "high": "Tinggi",
+    "medium": "Sedang",
+    "low": "Rendah"
+  },
+  "filter": {
+    "all": "Semua",
+    "searchPlaceholder": "Cari berdasarkan nama aplikasi atau ID CVE...",
+    "noResults": "Tidak ada kerentanan yang cocok dengan filter saat ini"
+  },
+  "error": {
+    "title": "Gagal Memuat Kerentanan"
+  },
+  "card": {
+    "installed": "Terpasang: {{version}}",
+    "fixAvailable": "Perbaikan: {{version}}",
+    "noFix": "Tidak ada perbaikan yang tersedia",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Pertama terdeteksi: {{date}}",
+    "lastScanned": "Terakhir dipindai: {{date}}",
+    "viewDetails": "Lihat Detail CVE",
+    "checkForUpdates": "Periksa Pembaruan"
+  },
+  "pagination": {
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "page": "Halaman {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Gagal memuat data kerentanan"
+  }
+}

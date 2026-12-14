@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Hotövervakning",
+  "loading": "Läser in...",
+  "statusBar": {
+    "blacklistVersion": "Svartlista",
+    "connectionsScanned": "Anslutningar genomsökta {{time}}",
+    "dnsScanned": "DNS genomsökt {{time}}",
+    "threatsDetected": "{{count}} hot upptäckt",
+    "threatsDetectedPlural": "{{count}} hot upptäckta",
+    "noThreatsDetected": "Inga hot upptäckta"
+  },
+  "allClear": {
+    "title": "Allt ser bra ut",
+    "description": "Inga misstänkta anslutningar eller DNS-poster har upptäckts. Övervakningen fortsätter att skanna i bakgrunden."
+  },
+  "flaggedConnections": "Flaggade anslutningar",
+  "flaggedDnsEntries": "Flaggade DNS-poster",
+  "connectionPid": "PID {{pid}}"
+}

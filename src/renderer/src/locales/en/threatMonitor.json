@@ -1,0 +1,20 @@
+{
+  "pageTitle": "Threat Monitor",
+  "pageDescription": "Real-time monitoring of network connections against free public threat feeds (abuse.ch, Spamhaus).",
+  "loading": "Loading...",
+  "statusBar": {
+    "blacklistVersion": "Blacklist",
+    "connectionsScanned": "Connections scanned {{time}}",
+    "dnsScanned": "DNS scanned {{time}}",
+    "threatsDetected": "{{count}} threat detected",
+    "threatsDetectedPlural": "{{count}} threats detected",
+    "noThreatsDetected": "No threats detected"
+  },
+  "allClear": {
+    "title": "All clear",
+    "description": "No suspicious connections or DNS entries have been detected. The monitor continues scanning in the background."
+  },
+  "flaggedConnections": "Flagged Connections",
+  "flaggedDnsEntries": "Flagged DNS Entries",
+  "connectionPid": "PID {{pid}}"
+}

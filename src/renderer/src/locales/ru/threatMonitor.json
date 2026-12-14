@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Монитор угроз",
+  "loading": "Загрузка...",
+  "statusBar": {
+    "blacklistVersion": "Чёрный список",
+    "connectionsScanned": "Подключения проверены {{time}}",
+    "dnsScanned": "DNS проверен {{time}}",
+    "threatsDetected": "Обнаружена {{count}} угроза",
+    "threatsDetectedPlural": "Обнаружено угроз: {{count}}",
+    "noThreatsDetected": "Угроз не обнаружено"
+  },
+  "allClear": {
+    "title": "Всё в порядке",
+    "description": "Подозрительные подключения или записи DNS не обнаружены. Монитор продолжает сканирование в фоновом режиме."
+  },
+  "flaggedConnections": "Подозрительные подключения",
+  "flaggedDnsEntries": "Подозрительные записи DNS",
+  "connectionPid": "PID {{pid}}"
+}

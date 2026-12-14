@@ -1,0 +1,25 @@
+# Native Windows ARM64 builds keep their own installer and update channel.
+# Preserve the existing x64 filenames and latest.yml for installed clients.
+extends: ./electron-builder.yml
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - arm64
+    - target: portable
+      arch:
+        - arm64
+
+nsis:
+  artifactName: Tidy-and-Sweep-Setup-${version}-arm64.${ext}
+
+portable:
+  artifactName: Tidy-and-Sweep-Portable-${version}-arm64.${ext}
+
+publish:
+  provider: github
+  owner: hirejohndougan-art
+  repo: tidysweep
+  releaseType: release
+  channel: latest-arm64

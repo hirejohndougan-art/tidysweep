@@ -1,0 +1,8 @@
+{
+  "$schema": "../schema/rules.schema.json",
+  "type": "steam",
+  "libraries": [
+    "${HOME}/.steam/steam",
+    "${LOCAL_SHARE}/Steam"
+  ]
+}

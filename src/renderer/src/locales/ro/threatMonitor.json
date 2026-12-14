@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitorizare amenințări",
+  "loading": "Se încarcă...",
+  "statusBar": {
+    "blacklistVersion": "Listă neagră",
+    "connectionsScanned": "Conexiuni scanate {{time}}",
+    "dnsScanned": "DNS scanat {{time}}",
+    "threatsDetected": "{{count}} amenințare detectată",
+    "threatsDetectedPlural": "{{count}} amenințări detectate",
+    "noThreatsDetected": "Nu au fost detectate amenințări"
+  },
+  "allClear": {
+    "title": "Totul este în regulă",
+    "description": "Nu au fost detectate conexiuni sau înregistrări DNS suspecte. Monitorizarea continuă scanarea în fundal."
+  },
+  "flaggedConnections": "Conexiuni semnalate",
+  "flaggedDnsEntries": "Înregistrări DNS semnalate",
+  "connectionPid": "PID {{pid}}"
+}

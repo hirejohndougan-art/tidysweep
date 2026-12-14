@@ -1,0 +1,71 @@
+{
+  "pageTitle": "Breach Monitor",
+  "pageDescription": "Check if your email addresses have been exposed in known data breaches",
+  "loading": "Loading breach data...",
+  "summary": {
+    "totalBreaches": "Total Breaches",
+    "unacknowledged": "New",
+    "emailsMonitored": "Emails Monitored",
+    "emailsMonitoredTooltip": "You can monitor up to 10 email addresses. Lookups go straight from this computer to the breach service."
+  },
+  "addEmail": {
+    "placeholder": "Enter an email address",
+    "button": "Add Email",
+    "adding": "Adding..."
+  },
+  "toast": {
+    "fetchFailed": "Failed to load breach data",
+    "addFailed": "Failed to add email",
+    "removeFailed": "Failed to remove email",
+    "invalidEmail": "Please enter a valid email address",
+    "limitReached": "Email limit reached for your plan",
+    "acknowledged": "Breaches marked as reviewed",
+    "acknowledgeFailed": "Failed to acknowledge breaches"
+  },
+  "emptyState": {
+    "noEmails": "No emails monitored",
+    "noEmailsDesc": "Add an email address to check for past data breaches and continuously monitor for new leaks.",
+    "allClear": "All clear",
+    "allClearDesc": "None of your monitored emails have been found in any known data breaches.",
+    "noBreachesForEmail": "No breaches found for this email",
+    "selectEmail": "Select an email from the list to view breach details"
+  },
+  "error": {
+    "title": "Failed to load breach data",
+    "description": "Check your internet connection and try again. Free lookups are limited to about 25 per hour."
+  },
+  "emailList": {
+    "breaches": "{{count}} breach",
+    "breaches_other": "{{count}} breaches",
+    "newBreaches": "{{count}} new",
+    "noBreaches": "No breaches",
+    "checking": "Checking...",
+    "paused": "Paused",
+    "remove": "Remove email",
+    "lastChecked": "Checked {{date}}"
+  },
+  "table": {
+    "email": "Email",
+    "breach": "Breach",
+    "date": "Date",
+    "accounts": "Accounts",
+    "data": "Compromised Data",
+    "status": "Status",
+    "actions": "",
+    "new": "New",
+    "reviewed": "Reviewed",
+    "sensitive": "Sensitive Breach",
+    "verified": "Verified",
+    "unverified": "Unverified"
+  },
+  "filter": {
+    "allEmails": "All emails"
+  },
+  "actions": {
+    "acknowledge": "Mark as reviewed",
+    "acknowledgeTooltip": "Mark this breach as seen so it no longer appears as new or triggers notifications",
+    "acknowledgeAll": "Mark all as reviewed",
+    "acknowledgeAllTooltip": "Mark all unreviewed breaches as seen"
+  },
+  "refetchButton": "Refresh"
+}

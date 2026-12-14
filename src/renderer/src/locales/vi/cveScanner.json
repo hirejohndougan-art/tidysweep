@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Lỗ hổng bảo mật",
+  "refetchButton": "Làm mới",
+  "emptyState": {
+    "title": "Không phát hiện lỗ hổng bảo mật"
+  },
+  "severity": {
+    "critical": "Nghiêm trọng",
+    "high": "Cao",
+    "medium": "Trung bình",
+    "low": "Thấp",
+    "none": "Không có"
+  },
+  "summary": {
+    "total": "Tổng cộng",
+    "critical": "Nghiêm trọng",
+    "high": "Cao",
+    "medium": "Trung bình",
+    "low": "Thấp"
+  },
+  "filter": {
+    "all": "Tất cả",
+    "searchPlaceholder": "Tìm theo tên ứng dụng hoặc mã CVE...",
+    "noResults": "Không có lỗ hổng bảo mật nào khớp với bộ lọc hiện tại"
+  },
+  "error": {
+    "title": "Không thể tải lỗ hổng bảo mật"
+  },
+  "card": {
+    "installed": "Đã cài đặt: {{version}}",
+    "fixAvailable": "Bản vá: {{version}}",
+    "noFix": "Chưa có bản vá",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Phát hiện lần đầu: {{date}}",
+    "lastScanned": "Quét lần cuối: {{date}}",
+    "viewDetails": "Xem chi tiết CVE",
+    "checkForUpdates": "Kiểm tra bản cập nhật"
+  },
+  "pagination": {
+    "previous": "Trước",
+    "next": "Tiếp",
+    "page": "Trang {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Không thể tải dữ liệu lỗ hổng bảo mật"
+  }
+}

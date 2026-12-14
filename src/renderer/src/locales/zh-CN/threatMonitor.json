@@ -1,0 +1,19 @@
+{
+  "pageTitle": "威胁监视器",
+  "loading": "正在加载...",
+  "statusBar": {
+    "blacklistVersion": "黑名单",
+    "connectionsScanned": "连接扫描于 {{time}}",
+    "dnsScanned": "DNS 扫描于 {{time}}",
+    "threatsDetected": "已检测到 {{count}} 个威胁",
+    "threatsDetectedPlural": "已检测到 {{count}} 个威胁",
+    "noThreatsDetected": "未检测到威胁"
+  },
+  "allClear": {
+    "title": "一切正常",
+    "description": "未检测到可疑连接或 DNS 条目。监视器将继续在后台扫描。"
+  },
+  "flaggedConnections": "已标记的连接",
+  "flaggedDnsEntries": "已标记的 DNS 条目",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Vulnerabilidades",
+  "refetchButton": "Actualizar",
+  "emptyState": {
+    "title": "No se detectaron vulnerabilidades"
+  },
+  "severity": {
+    "critical": "Crítica",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja",
+    "none": "Ninguna"
+  },
+  "summary": {
+    "total": "Total",
+    "critical": "Crítica",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja"
+  },
+  "filter": {
+    "all": "Todas",
+    "searchPlaceholder": "Buscar por nombre de aplicación o ID de CVE...",
+    "noResults": "Ninguna vulnerabilidad coincide con los filtros actuales"
+  },
+  "error": {
+    "title": "No se pudieron cargar las vulnerabilidades"
+  },
+  "card": {
+    "installed": "Instalada: {{version}}",
+    "fixAvailable": "Corrección: {{version}}",
+    "noFix": "No hay corrección disponible",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Detectada por primera vez: {{date}}",
+    "lastScanned": "Último análisis: {{date}}",
+    "viewDetails": "Ver detalles de CVE",
+    "checkForUpdates": "Buscar actualizaciones"
+  },
+  "pagination": {
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "No se pudieron cargar los datos de vulnerabilidades"
+  }
+}

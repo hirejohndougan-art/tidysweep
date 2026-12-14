@@ -1,0 +1,19 @@
+{
+  "pageTitle": "ניטור איומים",
+  "loading": "טוען...",
+  "statusBar": {
+    "blacklistVersion": "רשימה שחורה",
+    "connectionsScanned": "חיבורים נסרקו {{time}}",
+    "dnsScanned": "DNS נסרק {{time}}",
+    "threatsDetected": "זוהה איום {{count}}",
+    "threatsDetectedPlural": "זוהו {{count}} איומים",
+    "noThreatsDetected": "לא זוהו איומים"
+  },
+  "allClear": {
+    "title": "הכול תקין",
+    "description": "לא זוהו חיבורים חשודים או רשומות DNS חשודות. הניטור ממשיך לסרוק ברקע."
+  },
+  "flaggedConnections": "חיבורים שסומנו",
+  "flaggedDnsEntries": "רשומות DNS שסומנו",
+  "connectionPid": "PID {{pid}}"
+}

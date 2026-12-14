@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Fenyegetésfigyelő",
+  "loading": "Betöltés...",
+  "statusBar": {
+    "blacklistVersion": "Tiltólista",
+    "connectionsScanned": "Kapcsolatok ellenőrizve: {{time}}",
+    "dnsScanned": "DNS ellenőrizve: {{time}}",
+    "threatsDetected": "{{count}} fenyegetés észlelve",
+    "threatsDetectedPlural": "{{count}} fenyegetés észlelve",
+    "noThreatsDetected": "Nem észlelhető fenyegetés"
+  },
+  "allClear": {
+    "title": "Minden rendben",
+    "description": "Nem észleltünk gyanús kapcsolatokat vagy DNS-bejegyzéseket. A figyelő a háttérben továbbra is ellenőriz."
+  },
+  "flaggedConnections": "Megjelölt kapcsolatok",
+  "flaggedDnsEntries": "Megjelölt DNS-bejegyzések",
+  "connectionPid": "PID {{pid}}"
+}

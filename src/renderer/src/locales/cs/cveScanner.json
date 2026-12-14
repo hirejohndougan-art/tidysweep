@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Zranitelnosti",
+  "refetchButton": "Obnovit",
+  "emptyState": {
+    "title": "Nebyly zjištěny žádné zranitelnosti"
+  },
+  "severity": {
+    "critical": "Kritická",
+    "high": "Vysoká",
+    "medium": "Střední",
+    "low": "Nízká",
+    "none": "Žádná"
+  },
+  "summary": {
+    "total": "Celkem",
+    "critical": "Kritická",
+    "high": "Vysoká",
+    "medium": "Střední",
+    "low": "Nízká"
+  },
+  "filter": {
+    "all": "Vše",
+    "searchPlaceholder": "Hledat podle názvu aplikace nebo ID CVE...",
+    "noResults": "Žádné zranitelnosti neodpovídají aktuálním filtrům"
+  },
+  "error": {
+    "title": "Nepodařilo se načíst zranitelnosti"
+  },
+  "card": {
+    "installed": "Nainstalováno: {{version}}",
+    "fixAvailable": "Oprava: {{version}}",
+    "noFix": "Není k dispozici žádná oprava",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Poprvé zjištěno: {{date}}",
+    "lastScanned": "Naposledy zkontrolováno: {{date}}",
+    "viewDetails": "Zobrazit podrobnosti CVE",
+    "checkForUpdates": "Zkontrolovat aktualizace"
+  },
+  "pagination": {
+    "previous": "Předchozí",
+    "next": "Další",
+    "page": "Stránka {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Nepodařilo se načíst data o zranitelnostech"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Kerentanan",
+  "refetchButton": "Muat semula",
+  "emptyState": {
+    "title": "Tiada Kerentanan Dikesan"
+  },
+  "severity": {
+    "critical": "Kritikal",
+    "high": "Tinggi",
+    "medium": "Sederhana",
+    "low": "Rendah",
+    "none": "Tiada"
+  },
+  "summary": {
+    "total": "Jumlah",
+    "critical": "Kritikal",
+    "high": "Tinggi",
+    "medium": "Sederhana",
+    "low": "Rendah"
+  },
+  "filter": {
+    "all": "Semua",
+    "searchPlaceholder": "Cari mengikut nama aplikasi atau ID CVE...",
+    "noResults": "Tiada kerentanan sepadan dengan penapis semasa anda"
+  },
+  "error": {
+    "title": "Gagal Memuatkan Kerentanan"
+  },
+  "card": {
+    "installed": "Dipasang: {{version}}",
+    "fixAvailable": "Pembaikan: {{version}}",
+    "noFix": "Tiada pembaikan tersedia",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Pertama dikesan: {{date}}",
+    "lastScanned": "Terakhir diimbas: {{date}}",
+    "viewDetails": "Lihat Butiran CVE",
+    "checkForUpdates": "Semak Kemas Kini"
+  },
+  "pagination": {
+    "previous": "Sebelumnya",
+    "next": "Seterusnya",
+    "page": "Halaman {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Gagal memuatkan data kerentanan"
+  }
+}

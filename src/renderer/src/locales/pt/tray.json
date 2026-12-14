@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Abrir Tidy & Sweep",
+  "quit": "Sair",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Tarefa Agendada",
+  "scheduledTaskNotificationBody": "A executar \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Verificação Concluída",
+  "scanCompleteNotificationBody": "Foram encontrados {{itemCount}} itens ({{sizeMB}} MB) que podem ser limpos.",
+  "scheduledScanName": "Verificação Agendada",
+  "rendererStartupFailureTitle": "Não foi possível iniciar o Tidy & Sweep",
+  "rendererStartupFailureMessage": "O Tidy & Sweep não conseguiu iniciar sua interface e precisa ser fechado. Inclua o arquivo de log indicado abaixo ao relatar este problema."
+}

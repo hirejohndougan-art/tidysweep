@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Вразливості",
+  "refetchButton": "Оновити",
+  "emptyState": {
+    "title": "Вразливостей не виявлено"
+  },
+  "severity": {
+    "critical": "Критичний",
+    "high": "Високий",
+    "medium": "Середній",
+    "low": "Низький",
+    "none": "Немає"
+  },
+  "summary": {
+    "total": "Усього",
+    "critical": "Критичний",
+    "high": "Високий",
+    "medium": "Середній",
+    "low": "Низький"
+  },
+  "filter": {
+    "all": "Усі",
+    "searchPlaceholder": "Пошук за назвою програми або ID CVE...",
+    "noResults": "Жодна вразливість не відповідає поточним фільтрам"
+  },
+  "error": {
+    "title": "Не вдалося завантажити вразливості"
+  },
+  "card": {
+    "installed": "Встановлено: {{version}}",
+    "fixAvailable": "Виправлення: {{version}}",
+    "noFix": "Виправлення недоступне",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Вперше виявлено: {{date}}",
+    "lastScanned": "Останнє сканування: {{date}}",
+    "viewDetails": "Переглянути відомості CVE",
+    "checkForUpdates": "Перевірити наявність оновлень"
+  },
+  "pagination": {
+    "previous": "Попередня",
+    "next": "Наступна",
+    "page": "Сторінка {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Не вдалося завантажити дані про вразливості"
+  }
+}

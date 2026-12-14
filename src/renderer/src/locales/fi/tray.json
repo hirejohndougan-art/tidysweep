@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Avaa Tidy & Sweep",
+  "quit": "Lopeta",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Ajastettu tehtävä",
+  "scheduledTaskNotificationBody": "Suoritetaan \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Tarkistus valmis",
+  "scanCompleteNotificationBody": "Löytyi {{itemCount}} kohdetta ({{sizeMB}} MB), jotka voidaan puhdistaa.",
+  "scheduledScanName": "Ajastettu tarkistus",
+  "rendererStartupFailureTitle": "Tidy & Sweep ei käynnistynyt",
+  "rendererStartupFailureMessage": "Tidy & Sweep ei voinut käynnistää käyttöliittymäänsä, ja se on suljettava. Liitä alla mainittu lokitiedosto mukaan, kun ilmoitat tästä ongelmasta."
+}

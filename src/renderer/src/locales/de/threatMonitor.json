@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Bedrohungsmonitor",
+  "loading": "Wird geladen...",
+  "statusBar": {
+    "blacklistVersion": "Blacklist",
+    "connectionsScanned": "Verbindungen überprüft {{time}}",
+    "dnsScanned": "DNS überprüft {{time}}",
+    "threatsDetected": "{{count}} Bedrohung erkannt",
+    "threatsDetectedPlural": "{{count}} Bedrohungen erkannt",
+    "noThreatsDetected": "Keine Bedrohungen erkannt"
+  },
+  "allClear": {
+    "title": "Alles in Ordnung",
+    "description": "Es wurden keine verdächtigen Verbindungen oder DNS-Einträge erkannt. Der Monitor setzt die Überprüfung im Hintergrund fort."
+  },
+  "flaggedConnections": "Markierte Verbindungen",
+  "flaggedDnsEntries": "Markierte DNS-Einträge",
+  "connectionPid": "PID {{pid}}"
+}

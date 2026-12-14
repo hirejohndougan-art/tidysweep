@@ -1,0 +1,69 @@
+{
+  "pageTitle": "侵害モニター",
+  "pageDescription": "メールアドレスが既知のデータ侵害で漏えいしていないか確認します",
+  "loading": "侵害データを読み込んでいます...",
+  "summary": {
+    "totalBreaches": "侵害総数",
+    "unacknowledged": "新規",
+    "emailsMonitored": "監視中のメール"
+  },
+  "addEmail": {
+    "placeholder": "メールアドレスを入力",
+    "button": "メールを追加",
+    "adding": "追加しています..."
+  },
+  "toast": {
+    "fetchFailed": "侵害データの読み込みに失敗しました",
+    "addFailed": "メールの追加に失敗しました",
+    "removeFailed": "メールの削除に失敗しました",
+    "invalidEmail": "有効なメールアドレスを入力してください",
+    "limitReached": "ご利用のプランのメール上限に達しました",
+    "acknowledged": "侵害を確認済みにしました",
+    "acknowledgeFailed": "侵害の確認済みへの変更に失敗しました"
+  },
+  "emptyState": {
+    "noEmails": "監視中のメールはありません",
+    "noEmailsDesc": "メールアドレスを追加すると、過去のデータ侵害を確認し、新たな漏えいを継続的に監視できます。",
+    "allClear": "問題は見つかりませんでした",
+    "allClearDesc": "監視中のメールアドレスは、既知のデータ侵害では見つかっていません。",
+    "noBreachesForEmail": "このメールでは侵害は見つかりませんでした",
+    "selectEmail": "一覧からメールを選択して侵害の詳細を表示します"
+  },
+  "error": {
+    "title": "侵害データの読み込みに失敗しました"
+  },
+  "emailList": {
+    "breaches": "{{count}} 件の侵害",
+    "breaches_other": "{{count}} 件の侵害",
+    "newBreaches": "{{count}} 件の新規",
+    "noBreaches": "侵害なし",
+    "checking": "確認しています...",
+    "paused": "一時停止中",
+    "remove": "メールを削除",
+    "lastChecked": "{{date}} に確認"
+  },
+  "table": {
+    "email": "メール",
+    "breach": "侵害",
+    "date": "日付",
+    "accounts": "アカウント数",
+    "data": "漏えいしたデータ",
+    "status": "状態",
+    "actions": "",
+    "new": "新規",
+    "reviewed": "確認済み",
+    "sensitive": "機密性の高い侵害",
+    "verified": "確認済み",
+    "unverified": "未確認"
+  },
+  "filter": {
+    "allEmails": "すべてのメール"
+  },
+  "actions": {
+    "acknowledge": "確認済みにする",
+    "acknowledgeTooltip": "この侵害を確認済みにして、新規として表示されたり通知が送信されたりしないようにします",
+    "acknowledgeAll": "すべて確認済みにする",
+    "acknowledgeAllTooltip": "未確認の侵害をすべて確認済みにします"
+  },
+  "refetchButton": "更新"
+}

@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "เปิด Tidy & Sweep",
+  "quit": "ออก",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - งานที่กำหนดเวลาไว้",
+  "scheduledTaskNotificationBody": "กำลังเรียกใช้ \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - การสแกนเสร็จสมบูรณ์",
+  "scanCompleteNotificationBody": "พบ {{itemCount}} รายการ ({{sizeMB}} MB) ที่สามารถล้างได้",
+  "scheduledScanName": "การสแกนตามกำหนดเวลา",
+  "rendererStartupFailureTitle": "ไม่สามารถเริ่ม Tidy & Sweep ได้",
+  "rendererStartupFailureMessage": "Tidy & Sweep ไม่สามารถเริ่มส่วนติดต่อผู้ใช้ได้และจำเป็นต้องปิด โปรดแนบไฟล์บันทึกที่แสดงด้านล่างเมื่อรายงานปัญหานี้"
+}

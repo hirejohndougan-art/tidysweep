@@ -1,0 +1,69 @@
+{
+  "pageTitle": "外洩監控",
+  "pageDescription": "檢查您的電子郵件地址是否曾在已知資料外洩事件中曝光",
+  "loading": "正在載入外洩資料...",
+  "summary": {
+    "totalBreaches": "外洩總數",
+    "unacknowledged": "新增",
+    "emailsMonitored": "監控中的電子郵件"
+  },
+  "addEmail": {
+    "placeholder": "輸入電子郵件地址",
+    "button": "新增電子郵件",
+    "adding": "新增中..."
+  },
+  "toast": {
+    "fetchFailed": "載入外洩資料失敗",
+    "addFailed": "新增電子郵件失敗",
+    "removeFailed": "移除電子郵件失敗",
+    "invalidEmail": "請輸入有效的電子郵件地址",
+    "limitReached": "已達到您方案的電子郵件數量上限",
+    "acknowledged": "外洩事件已標記為已檢閱",
+    "acknowledgeFailed": "標記外洩事件失敗"
+  },
+  "emptyState": {
+    "noEmails": "沒有監控中的電子郵件",
+    "noEmailsDesc": "新增電子郵件地址，以檢查過去的資料外洩事件，並持續監控新的外洩。",
+    "allClear": "一切正常",
+    "allClearDesc": "您監控中的電子郵件皆未在任何已知資料外洩事件中被發現。",
+    "noBreachesForEmail": "此電子郵件未發現外洩事件",
+    "selectEmail": "請從清單中選取電子郵件以檢視外洩詳細資料"
+  },
+  "error": {
+    "title": "載入外洩資料失敗"
+  },
+  "emailList": {
+    "breaches": "{{count}} 次外洩",
+    "breaches_other": "{{count}} 次外洩",
+    "newBreaches": "{{count}} 筆新增",
+    "noBreaches": "無外洩事件",
+    "checking": "檢查中...",
+    "paused": "已暫停",
+    "remove": "移除電子郵件",
+    "lastChecked": "於 {{date}} 檢查"
+  },
+  "table": {
+    "email": "電子郵件",
+    "breach": "外洩事件",
+    "date": "日期",
+    "accounts": "帳戶",
+    "data": "遭洩資料",
+    "status": "狀態",
+    "actions": "",
+    "new": "新增",
+    "reviewed": "已檢閱",
+    "sensitive": "敏感外洩事件",
+    "verified": "已驗證",
+    "unverified": "未驗證"
+  },
+  "filter": {
+    "allEmails": "所有電子郵件"
+  },
+  "actions": {
+    "acknowledge": "標記為已檢閱",
+    "acknowledgeTooltip": "將此外洩事件標記為已查看，使其不再顯示為新增或觸發通知",
+    "acknowledgeAll": "全部標記為已檢閱",
+    "acknowledgeAllTooltip": "將所有未檢閱的外洩事件標記為已查看"
+  },
+  "refetchButton": "重新整理"
+}

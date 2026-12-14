@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Podatności",
+  "refetchButton": "Odśwież",
+  "emptyState": {
+    "title": "Nie wykryto podatności"
+  },
+  "severity": {
+    "critical": "Krytyczny",
+    "high": "Wysoki",
+    "medium": "Średni",
+    "low": "Niski",
+    "none": "Brak"
+  },
+  "summary": {
+    "total": "Łącznie",
+    "critical": "Krytyczne",
+    "high": "Wysokie",
+    "medium": "Średnie",
+    "low": "Niskie"
+  },
+  "filter": {
+    "all": "Wszystkie",
+    "searchPlaceholder": "Szukaj według nazwy aplikacji lub identyfikatora CVE...",
+    "noResults": "Żadne podatności nie pasują do bieżących filtrów"
+  },
+  "error": {
+    "title": "Nie udało się załadować podatności"
+  },
+  "card": {
+    "installed": "Zainstalowana wersja: {{version}}",
+    "fixAvailable": "Poprawka: {{version}}",
+    "noFix": "Brak dostępnej poprawki",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Pierwsze wykrycie: {{date}}",
+    "lastScanned": "Ostatnie skanowanie: {{date}}",
+    "viewDetails": "Wyświetl szczegóły CVE",
+    "checkForUpdates": "Sprawdź aktualizacje"
+  },
+  "pagination": {
+    "previous": "Poprzednia",
+    "next": "Następna",
+    "page": "Strona {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Nie udało się załadować danych o podatnościach"
+  }
+}

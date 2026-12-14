@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Åbn Tidy & Sweep",
+  "quit": "Afslut",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Planlagt opgave",
+  "scheduledTaskNotificationBody": "Kører \"{{name}}\"...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Scanning fuldført",
+  "scanCompleteNotificationBody": "Fandt {{itemCount}} elementer ({{sizeMB}} MB), der kan ryddes op.",
+  "scheduledScanName": "Planlagt scanning",
+  "rendererStartupFailureTitle": "Tidy & Sweep kunne ikke starte",
+  "rendererStartupFailureMessage": "Tidy & Sweep kunne ikke starte sin brugerflade og skal lukkes. Vedlæg logfilen vist nedenfor, når du rapporterer problemet."
+}

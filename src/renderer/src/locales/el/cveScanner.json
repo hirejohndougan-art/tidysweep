@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Ευπάθειες",
+  "refetchButton": "Ανανέωση",
+  "emptyState": {
+    "title": "Δεν εντοπίστηκαν ευπάθειες"
+  },
+  "severity": {
+    "critical": "Κρίσιμη",
+    "high": "Υψηλή",
+    "medium": "Μέτρια",
+    "low": "Χαμηλή",
+    "none": "Καμία"
+  },
+  "summary": {
+    "total": "Σύνολο",
+    "critical": "Κρίσιμη",
+    "high": "Υψηλή",
+    "medium": "Μέτρια",
+    "low": "Χαμηλή"
+  },
+  "filter": {
+    "all": "Όλες",
+    "searchPlaceholder": "Αναζήτηση με όνομα εφαρμογής ή αναγνωριστικό CVE...",
+    "noResults": "Καμία ευπάθεια δεν αντιστοιχεί στα τρέχοντα φίλτρα σας"
+  },
+  "error": {
+    "title": "Αποτυχία φόρτωσης ευπαθειών"
+  },
+  "card": {
+    "installed": "Εγκατεστημένη έκδοση: {{version}}",
+    "fixAvailable": "Διόρθωση: {{version}}",
+    "noFix": "Δεν υπάρχει διαθέσιμη διόρθωση",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Πρώτος εντοπισμός: {{date}}",
+    "lastScanned": "Τελευταία σάρωση: {{date}}",
+    "viewDetails": "Προβολή λεπτομερειών CVE",
+    "checkForUpdates": "Έλεγχος για ενημερώσεις"
+  },
+  "pagination": {
+    "previous": "Προηγούμενη",
+    "next": "Επόμενη",
+    "page": "Σελίδα {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Αποτυχία φόρτωσης δεδομένων ευπαθειών"
+  }
+}

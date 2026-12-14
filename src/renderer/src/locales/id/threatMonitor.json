@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitor Ancaman",
+  "loading": "Memuat...",
+  "statusBar": {
+    "blacklistVersion": "Daftar hitam",
+    "connectionsScanned": "Koneksi dipindai {{time}}",
+    "dnsScanned": "DNS dipindai {{time}}",
+    "threatsDetected": "{{count}} ancaman terdeteksi",
+    "threatsDetectedPlural": "{{count}} ancaman terdeteksi",
+    "noThreatsDetected": "Tidak ada ancaman yang terdeteksi"
+  },
+  "allClear": {
+    "title": "Aman",
+    "description": "Tidak ada koneksi atau entri DNS mencurigakan yang terdeteksi. Monitor akan terus memindai di latar belakang."
+  },
+  "flaggedConnections": "Koneksi yang Ditandai",
+  "flaggedDnsEntries": "Entri DNS yang Ditandai",
+  "connectionPid": "PID {{pid}}"
+}

@@ -1,0 +1,112 @@
+appId: com.tidyandsweep.app
+productName: Tidy and Sweep
+copyright: Copyright © 2026 Tidy and Sweep contributors. Based on Kudu, © 2024-2026 Kudu Contributors (MIT).
+
+directories:
+  buildResources: resources
+  output: dist
+
+files:
+  - out/**/*
+
+# Archive a separate copy so the portable marker never enters the installer.
+afterAllArtifactBuild: scripts/build-portable-zip.js
+
+extraResources:
+  - from: resources/icon.ico
+    to: icon.ico
+    filter:
+      - "**/*"
+  - from: resources/icon.png
+    to: icon.png
+    filter:
+      - "**/*"
+  - from: resources/icons
+    to: icons
+    filter:
+      - "**/*"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: resources/icon.ico
+  requestedExecutionLevel: requireAdministrator
+
+nsis:
+  oneClick: true
+  # Must stay in sync with win.requestedExecutionLevel above.
+  # requestedExecutionLevel only patches the manifest of Tidy and Sweep.exe — it has no
+  # effect on the installer. Left per-user (the default), the installer compiles
+  # with `RequestExecutionLevel user`, so it never elevates and then drops an
+  # admin-manifested exe into the user-writable %LOCALAPPDATA%\Programs. Going
+  # per-machine makes the installer request elevation up front, installs to
+  # Program Files, and marks isAdminRightsRequired in the update metadata.
+  perMachine: true
+  allowToChangeInstallationDirectory: false
+  deleteAppDataOnUninstall: false
+  shortcutName: "Tidy & Sweep"
+  artifactName: Tidy-and-Sweep-Setup-${version}.${ext}
+
+portable:
+  artifactName: Tidy-and-Sweep-Portable-${version}.${ext}
+  requestExecutionLevel: admin
+
+mac:
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+    - target: zip
+      arch:
+        - x64
+        - arm64
+  icon: resources/icon.png
+  category: public.app-categories.utilities
+  hardenedRuntime: true
+  entitlements: resources/entitlements.mac.plist
+  entitlementsInherit: resources/entitlements.mac.plist
+  notarize: true
+  artifactName: Tidy-and-Sweep-${version}-${arch}.${ext}
+
+linux:
+  target:
+    - target: AppImage
+      arch:
+        - x64
+        - arm64
+    - target: deb
+      arch:
+        - x64
+        - arm64
+  icon: resources/icons/
+  executableName: tidy-and-sweep
+  category: Utility
+
+# Stable AppImage name so electron-updater overwrites in place (#401).
+# A versioned basename makes doInstall delete the old file and write a new
+# name, leaving desktop/menu Exec= paths pointing at a missing binary.
+appImage:
+  artifactName: Tidy-and-Sweep-${arch}.${ext}
+
+deb:
+  artifactName: Tidy-and-Sweep-${version}-${arch}.${ext}
+  depends:
+    - libgtk-3-0
+    - libnss3
+    - libxss1
+    - libasound2 | libasound2t64
+    - libgbm1
+    - libfuse2 | libfuse2t64
+  afterInstall: scripts/deb-postinstall.sh
+
+publish:
+  provider: github
+  owner: hirejohndougan-art
+  repo: tidysweep
+  releaseType: release

@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Tidy & Sweep を開く",
+  "quit": "終了",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - スケジュールされたタスク",
+  "scheduledTaskNotificationBody": "\"{{name}}\" を実行しています...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - スキャン完了",
+  "scanCompleteNotificationBody": "クリーンアップ可能な項目が {{itemCount}} 件（{{sizeMB}} MB）見つかりました。",
+  "scheduledScanName": "スケジュールされたスキャン",
+  "rendererStartupFailureTitle": "Tidy & Sweep を起動できませんでした",
+  "rendererStartupFailureMessage": "Tidy & Sweep のインターフェースを起動できなかったため、終了する必要があります。この問題を報告する際は、以下に示すログファイルを添付してください。"
+}

@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Sårbarheter",
+  "refetchButton": "Oppdater",
+  "emptyState": {
+    "title": "Ingen sårbarheter oppdaget"
+  },
+  "severity": {
+    "critical": "Kritisk",
+    "high": "Høy",
+    "medium": "Middels",
+    "low": "Lav",
+    "none": "Ingen"
+  },
+  "summary": {
+    "total": "Totalt",
+    "critical": "Kritisk",
+    "high": "Høy",
+    "medium": "Middels",
+    "low": "Lav"
+  },
+  "filter": {
+    "all": "Alle",
+    "searchPlaceholder": "Søk etter appnavn eller CVE-ID...",
+    "noResults": "Ingen sårbarheter samsvarer med de gjeldende filtrene"
+  },
+  "error": {
+    "title": "Kunne ikke laste inn sårbarheter"
+  },
+  "card": {
+    "installed": "Installert: {{version}}",
+    "fixAvailable": "Løsning: {{version}}",
+    "noFix": "Ingen løsning tilgjengelig",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Først oppdaget: {{date}}",
+    "lastScanned": "Sist skannet: {{date}}",
+    "viewDetails": "Vis CVE-detaljer",
+    "checkForUpdates": "Se etter oppdateringer"
+  },
+  "pagination": {
+    "previous": "Forrige",
+    "next": "Neste",
+    "page": "Side {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Kunne ikke laste inn sårbarhetsdata"
+  }
+}

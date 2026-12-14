@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Tidy & Sweep megnyitása",
+  "quit": "Kilépés",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - Ütemezett feladat",
+  "scheduledTaskNotificationBody": "\"{{name}}\" futtatása...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - Vizsgálat befejezve",
+  "scanCompleteNotificationBody": "{{itemCount}} tisztítható elem található ({{sizeMB}} MB).",
+  "scheduledScanName": "Ütemezett vizsgálat",
+  "rendererStartupFailureTitle": "A Tidy & Sweep nem tudott elindulni",
+  "rendererStartupFailureMessage": "A Tidy & Sweep nem tudta elindítani a felületét, és be kell zárnia. A probléma jelentésekor mellékelje az alább megadott naplófájlt."
+}

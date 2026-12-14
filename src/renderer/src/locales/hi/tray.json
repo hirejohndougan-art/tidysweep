@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "Tidy & Sweep खोलें",
+  "quit": "बंद करें",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - निर्धारित कार्य",
+  "scheduledTaskNotificationBody": "\"{{name}}\" चल रहा है...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - स्कैन पूर्ण",
+  "scanCompleteNotificationBody": "साफ़ किए जा सकने वाले {{itemCount}} आइटम ({{sizeMB}} MB) मिले।",
+  "scheduledScanName": "निर्धारित स्कैन",
+  "rendererStartupFailureTitle": "Tidy & Sweep शुरू नहीं हो सका",
+  "rendererStartupFailureMessage": "Tidy & Sweep अपना इंटरफ़ेस शुरू नहीं कर सका और उसे बंद करना होगा। इस समस्या की रिपोर्ट करते समय कृपया नीचे दिखाई गई लॉग फ़ाइल शामिल करें।"
+}

@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Monitor breșe",
+  "pageDescription": "Verificați dacă adresele dvs. de e-mail au fost expuse în breșe de date cunoscute",
+  "loading": "Se încarcă datele despre breșe...",
+  "summary": {
+    "totalBreaches": "Total breșe",
+    "unacknowledged": "Noi",
+    "emailsMonitored": "E-mailuri monitorizate"
+  },
+  "addEmail": {
+    "placeholder": "Introduceți o adresă de e-mail",
+    "button": "Adăugați e-mail",
+    "adding": "Se adaugă..."
+  },
+  "toast": {
+    "fetchFailed": "Nu s-au putut încărca datele despre breșe",
+    "addFailed": "Nu s-a putut adăuga adresa de e-mail",
+    "removeFailed": "Nu s-a putut elimina adresa de e-mail",
+    "invalidEmail": "Introduceți o adresă de e-mail validă",
+    "limitReached": "A fost atinsă limita de e-mailuri pentru planul dvs.",
+    "acknowledged": "Breșele au fost marcate ca revizuite",
+    "acknowledgeFailed": "Nu s-au putut confirma breșele"
+  },
+  "emptyState": {
+    "noEmails": "Nu există e-mailuri monitorizate",
+    "noEmailsDesc": "Adăugați o adresă de e-mail pentru a verifica breșele de date din trecut și pentru a monitoriza continuu noi scurgeri de date.",
+    "allClear": "Nicio problemă",
+    "allClearDesc": "Niciunul dintre e-mailurile dvs. monitorizate nu a fost găsit în vreo breșă de date cunoscută.",
+    "noBreachesForEmail": "Nu au fost găsite breșe pentru acest e-mail",
+    "selectEmail": "Selectați un e-mail din listă pentru a vedea detaliile breșei"
+  },
+  "error": {
+    "title": "Nu s-au putut încărca datele despre breșe"
+  },
+  "emailList": {
+    "breaches": "{{count}} breșă",
+    "breaches_other": "{{count}} breșe",
+    "newBreaches": "{{count}} noi",
+    "noBreaches": "Nicio breșă",
+    "checking": "Se verifică...",
+    "paused": "În pauză",
+    "remove": "Eliminați e-mailul",
+    "lastChecked": "Verificat {{date}}"
+  },
+  "table": {
+    "email": "E-mail",
+    "breach": "Breșă",
+    "date": "Dată",
+    "accounts": "Conturi",
+    "data": "Date compromise",
+    "status": "Stare",
+    "actions": "",
+    "new": "Nou",
+    "reviewed": "Revizuit",
+    "sensitive": "Breșă sensibilă",
+    "verified": "Verificată",
+    "unverified": "Neverificată"
+  },
+  "filter": {
+    "allEmails": "Toate e-mailurile"
+  },
+  "actions": {
+    "acknowledge": "Marcați ca revizuită",
+    "acknowledgeTooltip": "Marcați această breșă ca văzută, astfel încât să nu mai apară ca nouă și să nu mai declanșeze notificări",
+    "acknowledgeAll": "Marcați totul ca revizuit",
+    "acknowledgeAllTooltip": "Marcați toate breșele nerevizuite ca văzute"
+  },
+  "refetchButton": "Reîmprospătați"
+}

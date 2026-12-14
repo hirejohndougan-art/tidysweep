@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Monitor de Ameaças",
+  "loading": "A carregar...",
+  "statusBar": {
+    "blacklistVersion": "Lista negra",
+    "connectionsScanned": "Ligações analisadas {{time}}",
+    "dnsScanned": "DNS analisado {{time}}",
+    "threatsDetected": "{{count}} ameaça detetada",
+    "threatsDetectedPlural": "{{count}} ameaças detetadas",
+    "noThreatsDetected": "Nenhuma ameaça detetada"
+  },
+  "allClear": {
+    "title": "Tudo em ordem",
+    "description": "Não foram detetadas ligações suspeitas nem entradas DNS suspeitas. O monitor continua a analisar em segundo plano."
+  },
+  "flaggedConnections": "Ligações assinaladas",
+  "flaggedDnsEntries": "Entradas DNS assinaladas",
+  "connectionPid": "PID {{pid}}"
+}

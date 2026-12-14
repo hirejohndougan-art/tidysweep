@@ -1,0 +1,19 @@
+{
+  "pageTitle": "Монітор загроз",
+  "loading": "Завантаження...",
+  "statusBar": {
+    "blacklistVersion": "Чорний список",
+    "connectionsScanned": "З’єднання перевірено {{time}}",
+    "dnsScanned": "DNS перевірено {{time}}",
+    "threatsDetected": "Виявлено {{count}} загрозу",
+    "threatsDetectedPlural": "Виявлено {{count}} загроз",
+    "noThreatsDetected": "Загроз не виявлено"
+  },
+  "allClear": {
+    "title": "Усе гаразд",
+    "description": "Підозрілих з’єднань або записів DNS не виявлено. Монітор продовжує перевірку у фоновому режимі."
+  },
+  "flaggedConnections": "Позначені з’єднання",
+  "flaggedDnsEntries": "Позначені записи DNS",
+  "connectionPid": "PID {{pid}}"
+}

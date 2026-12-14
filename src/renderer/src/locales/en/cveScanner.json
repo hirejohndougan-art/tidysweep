@@ -1,0 +1,51 @@
+{
+  "pageTitle": "Vulnerabilities",
+  "pageDescription": "Check recognised installed programs against the public NVD vulnerability database",
+  "loading": "Checking installed software against the NVD. The first scan can take a few minutes…",
+  "refetchButton": "Refresh",
+  "emptyState": {
+    "title": "No Vulnerabilities Detected",
+    "description": "No known CVEs were found for the programs this scanner recognises."
+  },
+  "severity": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "none": "None"
+  },
+  "summary": {
+    "total": "Total",
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "filter": {
+    "all": "All",
+    "searchPlaceholder": "Search by app name or CVE ID...",
+    "noResults": "No vulnerabilities match your current filters"
+  },
+  "error": {
+    "title": "Failed to Load Vulnerabilities",
+    "description": "Could not reach the NVD. Check your internet connection, or add a free NVD API key in Settings if you hit the rate limit."
+  },
+  "card": {
+    "installed": "Installed: {{version}}",
+    "fixAvailable": "Fix: {{version}}",
+    "noFix": "No fix available",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "First detected: {{date}}",
+    "lastScanned": "Last scanned: {{date}}",
+    "viewDetails": "View CVE Details",
+    "checkForUpdates": "Check for Updates"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Failed to load vulnerability data"
+  }
+}

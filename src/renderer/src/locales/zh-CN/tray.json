@@ -1,0 +1,12 @@
+{
+  "trayTooltip": "Tidy & Sweep",
+  "openKudu": "打开 Tidy & Sweep",
+  "quit": "退出",
+  "scheduledTaskNotificationTitle": "Tidy & Sweep - 计划任务",
+  "scheduledTaskNotificationBody": "正在运行“{{name}}”...",
+  "scanCompleteNotificationTitle": "Tidy & Sweep - 扫描完成",
+  "scanCompleteNotificationBody": "发现 {{itemCount}} 个可清理项（{{sizeMB}} MB）。",
+  "scheduledScanName": "计划扫描",
+  "rendererStartupFailureTitle": "Tidy & Sweep 无法启动",
+  "rendererStartupFailureMessage": "Tidy & Sweep 无法启动界面，需要关闭。报告此问题时，请附上下面所示的日志文件。"
+}

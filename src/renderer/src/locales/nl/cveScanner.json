@@ -1,0 +1,47 @@
+{
+  "pageTitle": "Kwetsbaarheden",
+  "refetchButton": "Vernieuwen",
+  "emptyState": {
+    "title": "Geen kwetsbaarheden gedetecteerd"
+  },
+  "severity": {
+    "critical": "Kritiek",
+    "high": "Hoog",
+    "medium": "Gemiddeld",
+    "low": "Laag",
+    "none": "Geen"
+  },
+  "summary": {
+    "total": "Totaal",
+    "critical": "Kritiek",
+    "high": "Hoog",
+    "medium": "Gemiddeld",
+    "low": "Laag"
+  },
+  "filter": {
+    "all": "Alle",
+    "searchPlaceholder": "Zoeken op app-naam of CVE-ID...",
+    "noResults": "Geen kwetsbaarheden komen overeen met uw huidige filters"
+  },
+  "error": {
+    "title": "Kwetsbaarheden laden mislukt"
+  },
+  "card": {
+    "installed": "Geïnstalleerd: {{version}}",
+    "fixAvailable": "Oplossing: {{version}}",
+    "noFix": "Geen oplossing beschikbaar",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "Voor het eerst gedetecteerd: {{date}}",
+    "lastScanned": "Laatst gescand: {{date}}",
+    "viewDetails": "CVE-details bekijken",
+    "checkForUpdates": "Controleren op updates"
+  },
+  "pagination": {
+    "previous": "Vorige",
+    "next": "Volgende",
+    "page": "Pagina {{current}}"
+  },
+  "toast": {
+    "fetchFailed": "Laden van kwetsbaarheidsgegevens mislukt"
+  }
+}

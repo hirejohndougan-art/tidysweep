@@ -1,0 +1,69 @@
+{
+  "pageTitle": "Giám sát rò rỉ dữ liệu",
+  "pageDescription": "Kiểm tra xem địa chỉ email của bạn có bị lộ trong các vụ rò rỉ dữ liệu đã biết hay không",
+  "loading": "Đang tải dữ liệu rò rỉ...",
+  "summary": {
+    "totalBreaches": "Tổng số vụ rò rỉ",
+    "unacknowledged": "Mới",
+    "emailsMonitored": "Email đang theo dõi"
+  },
+  "addEmail": {
+    "placeholder": "Nhập địa chỉ email",
+    "button": "Thêm email",
+    "adding": "Đang thêm..."
+  },
+  "toast": {
+    "fetchFailed": "Không thể tải dữ liệu rò rỉ",
+    "addFailed": "Không thể thêm email",
+    "removeFailed": "Không thể xóa email",
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ",
+    "limitReached": "Đã đạt giới hạn email cho gói của bạn",
+    "acknowledged": "Các vụ rò rỉ đã được đánh dấu là đã xem",
+    "acknowledgeFailed": "Không thể xác nhận các vụ rò rỉ"
+  },
+  "emptyState": {
+    "noEmails": "Chưa có email nào được theo dõi",
+    "noEmailsDesc": "Thêm một địa chỉ email để kiểm tra các vụ rò rỉ dữ liệu trước đây và liên tục theo dõi các vụ lộ lọt mới.",
+    "allClear": "Không phát hiện vấn đề",
+    "allClearDesc": "Không có email nào bạn đang theo dõi được tìm thấy trong bất kỳ vụ rò rỉ dữ liệu đã biết nào.",
+    "noBreachesForEmail": "Không tìm thấy vụ rò rỉ nào cho email này",
+    "selectEmail": "Chọn một email từ danh sách để xem chi tiết vụ rò rỉ"
+  },
+  "error": {
+    "title": "Không thể tải dữ liệu rò rỉ"
+  },
+  "emailList": {
+    "breaches": "{{count}} vụ rò rỉ",
+    "breaches_other": "{{count}} vụ rò rỉ",
+    "newBreaches": "{{count}} mới",
+    "noBreaches": "Không có vụ rò rỉ",
+    "checking": "Đang kiểm tra...",
+    "paused": "Đã tạm dừng",
+    "remove": "Xóa email",
+    "lastChecked": "Đã kiểm tra {{date}}"
+  },
+  "table": {
+    "email": "Email",
+    "breach": "Vụ rò rỉ",
+    "date": "Ngày",
+    "accounts": "Tài khoản",
+    "data": "Dữ liệu bị xâm phạm",
+    "status": "Trạng thái",
+    "actions": "",
+    "new": "Mới",
+    "reviewed": "Đã xem",
+    "sensitive": "Vụ rò rỉ nhạy cảm",
+    "verified": "Đã xác minh",
+    "unverified": "Chưa xác minh"
+  },
+  "filter": {
+    "allEmails": "Tất cả email"
+  },
+  "actions": {
+    "acknowledge": "Đánh dấu là đã xem",
+    "acknowledgeTooltip": "Đánh dấu vụ rò rỉ này là đã xem để không còn hiển thị là mới hoặc kích hoạt thông báo",
+    "acknowledgeAll": "Đánh dấu tất cả là đã xem",
+    "acknowledgeAllTooltip": "Đánh dấu tất cả các vụ rò rỉ chưa xem là đã xem"
+  },
+  "refetchButton": "Làm mới"
+}

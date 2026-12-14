@@ -1,0 +1,47 @@
+{
+  "pageTitle": "취약점",
+  "refetchButton": "새로 고침",
+  "emptyState": {
+    "title": "감지된 취약점 없음"
+  },
+  "severity": {
+    "critical": "심각",
+    "high": "높음",
+    "medium": "보통",
+    "low": "낮음",
+    "none": "없음"
+  },
+  "summary": {
+    "total": "전체",
+    "critical": "심각",
+    "high": "높음",
+    "medium": "보통",
+    "low": "낮음"
+  },
+  "filter": {
+    "all": "전체",
+    "searchPlaceholder": "앱 이름 또는 CVE ID로 검색...",
+    "noResults": "현재 필터와 일치하는 취약점이 없습니다"
+  },
+  "error": {
+    "title": "취약점을 불러오지 못했습니다"
+  },
+  "card": {
+    "installed": "설치됨: {{version}}",
+    "fixAvailable": "수정 버전: {{version}}",
+    "noFix": "사용 가능한 수정 사항 없음",
+    "cvss": "CVSS {{score}}",
+    "firstDetected": "최초 감지: {{date}}",
+    "lastScanned": "마지막 검사: {{date}}",
+    "viewDetails": "CVE 세부 정보 보기",
+    "checkForUpdates": "업데이트 확인"
+  },
+  "pagination": {
+    "previous": "이전",
+    "next": "다음",
+    "page": "{{current}}페이지"
+  },
+  "toast": {
+    "fetchFailed": "취약점 데이터를 불러오지 못했습니다"
+  }
+}
