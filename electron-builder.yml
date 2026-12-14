@@ -109,4 +109,4 @@ publish:
   provider: github
   owner: hirejohndougan-art
   repo: tidysweep
-  releaseType: release
+  releaseType: draft

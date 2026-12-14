@@ -38,7 +38,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: >-
           npx electron-builder ${{ matrix.args }}
-          ${{ github.event_name == 'workflow_dispatch' && '--publish always -c.publish.releaseType=draft' || '--publish never' }}
+          ${{ github.event_name == 'workflow_dispatch' && '--publish always' || '--publish never' }}
       - uses: actions/upload-artifact@v4
         with:
           name: tidy-and-sweep-${{ runner.os }}
