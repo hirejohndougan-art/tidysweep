@@ -42,7 +42,8 @@
     "optimization"
   ],
   "author": {
-    "name": "Tidy and Sweep contributors"
+    "name": "Tidy and Sweep contributors",
+    "email": "hirejohndougan-art@users.noreply.github.com"
   },
   "license": "MIT",
   "engines": {
