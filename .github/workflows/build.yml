@@ -1,14 +1,16 @@
 name: Build
 
-# Builds unsigned installers on every push and on demand, and attaches them to
-# the workflow run as downloadable artifacts. Nothing is published.
+# Builds unsigned installers on every push and attaches them to the run as
+# artifacts. Running it by hand ("Run workflow") also uploads the installers to
+# a DRAFT GitHub release for the current version. Drafts are visible only to
+# the repo owner until you press "Publish release".
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -31,7 +33,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx electron-builder ${{ matrix.args }} --publish never
+      - name: Package
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          npx electron-builder ${{ matrix.args }}
+          ${{ github.event_name == 'workflow_dispatch' && '--publish always -c.publish.releaseType=draft' || '--publish never' }}
       - uses: actions/upload-artifact@v4
         with:
           name: tidy-and-sweep-${{ runner.os }}
