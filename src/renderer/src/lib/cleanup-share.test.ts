@@ -1,4 +1,4 @@
-import { PROJECT_URL, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import {
   PROJECT_URL,
   cleanupCardSvg,
